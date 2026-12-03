@@ -2,7 +2,7 @@
   "name": "Philippines transit places",
   "publisher": "PhilippinesTransport.com",
   "homepage": "https://philippinestransport.com/philippines-transport-map/",
-  "updated": "2026-11-25",
+  "updated": "2026-12-03",
   "license": "ODbL-1.0",
   "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
   "attribution": "Positions © OpenStreetMap contributors (ODbL). Connections: PhilippinesTransport.com.",
@@ -69,6 +69,15 @@
       "lon": 121.05908,
       "position": "node/944867369 (Batangas City)",
       "wikidata": "Q1723"
+    },
+    {
+      "id": "puerto-galera",
+      "name": "Puerto Galera",
+      "kind": "town",
+      "lat": 13.50171,
+      "lon": 120.95434,
+      "position": "relation/3146584 (Puerto Galera municipality, Nominatim 2 Dec 2026)",
+      "wikidata": "Q107593"
     },
     {
       "id": "boracay",
@@ -320,6 +329,15 @@
       "lat": 9.75453,
       "lon": 126.0499,
       "position": "node/1021703341",
+      "wikidata": null
+    },
+    {
+      "id": "balatero-port",
+      "name": "Balatero Port",
+      "kind": "ferry-port",
+      "lat": 13.50658,
+      "lon": 120.93319,
+      "position": "relation/13957788 (Port of Puerto Galera, Balatero; Nominatim 2 Dec 2026)",
       "wikidata": null
     },
     {

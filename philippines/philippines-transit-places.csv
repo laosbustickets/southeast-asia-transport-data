@@ -6,6 +6,7 @@ puerto-princesa,Puerto Princesa,town,,9.73986,118.74382,node/278516701,Q111739
 baguio,Baguio,town,,16.41199,120.59339,node/1435307555,Q1822
 banaue,Banaue,town,,16.91177,121.06138,node/198500414,Q806138
 batangas,Batangas,town,,13.75526,121.05908,node/944867369 (Batangas City),Q1723
+puerto-galera,Puerto Galera,town,,13.50171,120.95434,"relation/3146584 (Puerto Galera municipality, Nominatim 2 Dec 2026)",Q107593
 boracay,Boracay,town,,11.9684,121.92003,"node/358670720 (Balabag, Boracay)",Q31477589
 el-nido,El Nido,town,,11.18004,119.3905,node/701810290,Q111483
 coron,Coron,town,,11.99855,120.20516,node/188143013,Q111414
@@ -34,6 +35,7 @@ siquijor,Siquijor port,ferry-port,,9.21891,123.51204,node/268430782,
 dumaguete,Dumaguete port,ferry-port,,9.31315,123.31141,node/582448189,
 surigao,Surigao City Ferry Terminal,ferry-port,,9.78233,125.50148,node/3394026098,
 dapa,Dapa port,ferry-port,,9.75453,126.0499,node/1021703341,
+balatero-port,Balatero Port,ferry-port,,13.50658,120.93319,"relation/13957788 (Port of Puerto Galera, Balatero; Nominatim 2 Dec 2026)",
 naia,Ninoy Aquino International Airport (NAIA),airport,MNL,14.51219,121.01466,relation/12733706,
 mactan-cebu,Mactan-Cebu International Airport,airport,CEB,10.31009,123.97969,relation/4040104,
 bohol-panglao,Bohol-Panglao International Airport,airport,TAG,9.5737,123.77097,relation/13149256,

@@ -8,20 +8,20 @@
  },
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "citation": "Laos Bus Tickets, \"Laos–China Railway timetable\", https://laosbustickets.com/train-tickets-laos/",
- "checkedAt": "2026-11-30T23:00:07.218Z",
+ "checkedAt": "2026-12-02T23:00:07.208Z",
  "updated": "every morning at 06:00 Laos time; if a check fails the previous timetable is kept",
  "timezones": {
   "LA": "Asia/Vientiane, UTC+7",
   "CN": "Asia/Shanghai, UTC+8 (stops in China)"
  },
  "dates": [
-  "2026-12-01",
-  "2026-12-02",
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
   "2026-12-06",
-  "2026-12-07"
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09"
  ],
  "summary": {
   "trainsNorthbound": 7,
@@ -36,13 +36,13 @@
    "from": "Vientiane",
    "to": "Kunming South",
    "runsOn": [
-    "2026-12-01",
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
    ],
    "weekdays": [
     "Monday",
@@ -143,21 +143,21 @@
    "from": "Vientiane",
    "to": "Boten",
    "runsOn": [
-    "2026-12-01",
-    "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
    ],
    "weekdays": [
-    "Tuesday",
-    "Wednesday",
     "Thursday",
-    "Friday"
+    "Friday",
+    "Saturday",
+    "Sunday"
    ],
    "weekdaysNotOnSaleYet": [
     "Monday",
-    "Saturday",
-    "Sunday"
+    "Tuesday",
+    "Wednesday"
    ],
    "stops": [
     {
@@ -248,13 +248,13 @@
    "from": "Vientiane",
    "to": "Luang Prabang",
    "runsOn": [
-    "2026-12-01",
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
    ],
    "weekdays": [
     "Monday",
@@ -299,13 +299,13 @@
    "from": "Vientiane",
    "to": "Kunming",
    "runsOn": [
-    "2026-12-01",
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
    ],
    "weekdays": [
     "Monday",
@@ -398,19 +398,22 @@
    "from": "Vientiane",
    "to": "Boten",
    "runsOn": [
-    "2026-12-01",
-    "2026-12-02"
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07"
    ],
    "weekdays": [
-    "Tuesday",
-    "Wednesday"
-   ],
-   "weekdaysNotOnSaleYet": [
     "Monday",
     "Thursday",
     "Friday",
     "Saturday",
     "Sunday"
+   ],
+   "weekdaysNotOnSaleYet": [
+    "Tuesday",
+    "Wednesday"
    ],
    "stops": [
     {
@@ -469,18 +472,12 @@
    "from": "Vientiane",
    "to": "Boten",
    "runsOn": [
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07"
+    "2026-12-08",
+    "2026-12-09"
    ],
    "weekdays": [
-    "Monday",
-    "Thursday",
-    "Friday",
-    "Saturday",
-    "Sunday"
+    "Tuesday",
+    "Wednesday"
    ],
    "weekdaysNotOnSaleYet": [],
    "stops": [
@@ -540,13 +537,13 @@
    "from": "Vientiane",
    "to": "Luang Prabang",
    "runsOn": [
-    "2026-12-01",
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
    ],
    "weekdays": [
     "Monday",
@@ -599,18 +596,12 @@
    "from": "Boten",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-01",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07"
+    "2026-12-03",
+    "2026-12-09"
    ],
    "weekdays": [
-    "Monday",
-    "Tuesday",
-    "Friday",
-    "Saturday",
-    "Sunday"
+    "Wednesday",
+    "Thursday"
    ],
    "weekdaysNotOnSaleYet": [],
    "stops": [
@@ -670,12 +661,18 @@
    "from": "Boten",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-02",
-    "2026-12-03"
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08"
    ],
    "weekdays": [
-    "Wednesday",
-    "Thursday"
+    "Monday",
+    "Tuesday",
+    "Friday",
+    "Saturday",
+    "Sunday"
    ],
    "weekdaysNotOnSaleYet": [],
    "stops": [
@@ -735,13 +732,13 @@
    "from": "Luang Prabang",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-01",
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
    ],
    "weekdays": [
     "Monday",
@@ -786,13 +783,13 @@
    "from": "Kunming South",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-01",
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
    ],
    "weekdays": [
     "Monday",
@@ -893,21 +890,21 @@
    "from": "Boten",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-01",
-    "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
    ],
    "weekdays": [
-    "Tuesday",
-    "Wednesday",
     "Thursday",
-    "Friday"
+    "Friday",
+    "Saturday",
+    "Sunday"
    ],
    "weekdaysNotOnSaleYet": [
     "Monday",
-    "Saturday",
-    "Sunday"
+    "Tuesday",
+    "Wednesday"
    ],
    "stops": [
     {
@@ -998,13 +995,13 @@
    "from": "Kunming",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-01",
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
    ],
    "weekdays": [
     "Monday",
@@ -1105,13 +1102,13 @@
    "from": "Luang Prabang",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-01",
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09"
    ],
    "weekdays": [
     "Monday",

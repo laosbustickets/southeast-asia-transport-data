@@ -2,7 +2,7 @@
   "name": "Philippines inter-island ferry routes",
   "publisher": "PhilippinesTransport.com",
   "homepage": "https://philippinestransport.com/philippines-transport-map/",
-  "updated": "2026-11-25",
+  "updated": "2026-12-03",
   "license": "ODbL-1.0",
   "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
   "attribution": "Positions © OpenStreetMap contributors (ODbL). Connections: PhilippinesTransport.com.",
@@ -10,6 +10,24 @@
   "routes": [
     {
       "number": 1,
+      "from": "Batangas Port",
+      "fromId": "batangas-port",
+      "fromLat": 13.75209,
+      "fromLon": 121.04191,
+      "to": "Balatero Port",
+      "toId": "balatero-port",
+      "toLat": 13.50658,
+      "toLon": 120.93319,
+      "operators": [
+        "Galerian Water Transport Services",
+        "Island Water"
+      ],
+      "page": "https://philippinestransport.com/manila-to-puerto-galera/",
+      "checked": "2026-12-03",
+      "sources": []
+    },
+    {
+      "number": 2,
       "from": "Batangas Port",
       "fromId": "batangas-port",
       "fromLat": 13.75209,
@@ -23,7 +41,7 @@
         "2GO Travel"
       ],
       "page": "https://philippinestransport.com/boracay/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "Starlite Ferries (Chelsea)",
@@ -36,7 +54,7 @@
       ]
     },
     {
-      "number": 2,
+      "number": 3,
       "from": "Manila North Harbor",
       "fromId": "manila-north-harbor",
       "fromLat": 14.60944,
@@ -49,7 +67,7 @@
         "2GO Travel"
       ],
       "page": "https://philippinestransport.com/manila/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "2GO Travel",
@@ -58,7 +76,7 @@
       ]
     },
     {
-      "number": 3,
+      "number": 4,
       "from": "Manila North Harbor",
       "fromId": "manila-north-harbor",
       "fromLat": 14.60944,
@@ -71,7 +89,7 @@
         "2GO Travel"
       ],
       "page": "https://philippinestransport.com/manila/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "2GO Travel",
@@ -80,7 +98,7 @@
       ]
     },
     {
-      "number": 4,
+      "number": 5,
       "from": "El Nido Ferry Terminal",
       "fromId": "el-nido",
       "fromLat": 11.18169,
@@ -93,7 +111,7 @@
         "Montenegro Lines"
       ],
       "page": "https://philippinestransport.com/el-nido-to-coron/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "Montenegro Lines",
@@ -102,7 +120,7 @@
       ]
     },
     {
-      "number": 5,
+      "number": 6,
       "from": "Hagnaya port",
       "fromId": "hagnaya",
       "fromLat": 11.09356,
@@ -116,7 +134,7 @@
         "Island Shipping Corporation"
       ],
       "page": "https://philippinestransport.com/cebu-to-bantayan/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "Super Shuttle Ferry (Asian Marine Transport Corporation)",
@@ -129,7 +147,7 @@
       ]
     },
     {
-      "number": 6,
+      "number": 7,
       "from": "Liloan port, Santander",
       "fromId": "liloan",
       "fromLat": 9.4166,
@@ -142,11 +160,11 @@
         "Maayo Shipping"
       ],
       "page": "https://philippinestransport.com/cebu/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": []
     },
     {
-      "number": 7,
+      "number": 8,
       "from": "Oslob port",
       "fromId": "oslob",
       "fromLat": 9.4314,
@@ -159,7 +177,7 @@
         "Super Shuttle Ferry (Asian Marine Transport Corporation)"
       ],
       "page": "https://philippinestransport.com/cebu-to-siquijor/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "Super Shuttle Ferry (Asian Marine Transport Corporation)",
@@ -168,7 +186,7 @@
       ]
     },
     {
-      "number": 8,
+      "number": 9,
       "from": "Cebu Pier 1",
       "fromId": "cebu-pier-1",
       "fromLat": 10.29254,
@@ -181,7 +199,7 @@
         "OceanJet"
       ],
       "page": "https://philippinestransport.com/cebu-to-bohol/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "OceanJet",
@@ -190,7 +208,7 @@
       ]
     },
     {
-      "number": 9,
+      "number": 10,
       "from": "Cebu Pier 1",
       "fromId": "cebu-pier-1",
       "fromLat": 10.29254,
@@ -204,7 +222,7 @@
         "FastCat (Archipelago Philippine Ferries Corporation)"
       ],
       "page": "https://philippinestransport.com/cebu-to-bohol/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "Lite Ferries",
@@ -217,7 +235,7 @@
       ]
     },
     {
-      "number": 10,
+      "number": 11,
       "from": "Tagbilaran port",
       "fromId": "tagbilaran",
       "fromLat": 9.64841,
@@ -230,7 +248,7 @@
         "OceanJet"
       ],
       "page": "https://philippinestransport.com/bohol/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "OceanJet",
@@ -239,7 +257,7 @@
       ]
     },
     {
-      "number": 11,
+      "number": 12,
       "from": "Tagbilaran port",
       "fromId": "tagbilaran",
       "fromLat": 9.64841,
@@ -252,7 +270,7 @@
         "Lite Ferries"
       ],
       "page": "https://philippinestransport.com/bohol/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "Lite Ferries",
@@ -261,7 +279,7 @@
       ]
     },
     {
-      "number": 12,
+      "number": 13,
       "from": "Tagbilaran port",
       "fromId": "tagbilaran",
       "fromLat": 9.64841,
@@ -274,7 +292,7 @@
         "OceanJet"
       ],
       "page": "https://philippinestransport.com/bohol/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "OceanJet",
@@ -283,7 +301,7 @@
       ]
     },
     {
-      "number": 13,
+      "number": 14,
       "from": "Dumaguete port",
       "fromId": "dumaguete",
       "fromLat": 9.31315,
@@ -296,7 +314,7 @@
         "OceanJet"
       ],
       "page": "https://philippinestransport.com/bohol/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "OceanJet",
@@ -305,7 +323,7 @@
       ]
     },
     {
-      "number": 14,
+      "number": 15,
       "from": "Cebu Pier 1",
       "fromId": "cebu-pier-1",
       "fromLat": 10.29254,
@@ -319,7 +337,7 @@
         "OceanJet"
       ],
       "page": "https://philippinestransport.com/siargao/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "Starlite Ferries (Chelsea)",
@@ -332,7 +350,7 @@
       ]
     },
     {
-      "number": 15,
+      "number": 16,
       "from": "Surigao City Ferry Terminal",
       "fromId": "surigao",
       "fromLat": 9.78233,
@@ -345,7 +363,7 @@
         "Evaristo & Sons Sea Transport"
       ],
       "page": "https://philippinestransport.com/surigao-to-siargao/",
-      "checked": "2026-11-25",
+      "checked": "2026-12-03",
       "sources": [
         {
           "name": "Evaristo & Sons Sea Transport",
