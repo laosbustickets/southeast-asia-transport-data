@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "name": "Thailand transport map geographic data",
-  "dateModified": "2026-11-19",
+  "dateModified": "2026-12-03",
   "attribution": "Geography: Natural Earth (public domain), GeoNames (CC BY 4.0), airport-codes/OurAirports (PDDL); inherited checkpoint positions © OpenStreetMap contributors (ODbL).",
   "license": "https://thailandtransporthub.com/data/LICENSE.txt",
   "note": "Geographic area references and schematic connections, not boarding entrances, current passenger services, fares or border permission.",
@@ -3934,6 +3934,34 @@
         "id": "bangkok--pattaya--road",
         "from": "bangkok",
         "to": "pattaya",
+        "via": [],
+        "mode": "road",
+        "geometry": "schematic-corridor",
+        "sourceIds": [
+          "map-natural-earth-places"
+        ],
+        "kind": "schematic-connection"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.5147,
+            13.75194
+          ],
+          [
+            99.52203,
+            14.01742
+          ]
+        ]
+      },
+      "properties": {
+        "id": "bangkok--kanchanaburi--road",
+        "from": "bangkok",
+        "to": "kanchanaburi",
         "via": [],
         "mode": "road",
         "geometry": "schematic-corridor",

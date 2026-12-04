@@ -1,6 +1,6 @@
 {
   "name": "Thailand transport map geographic data",
-  "dateModified": "2026-11-19",
+  "dateModified": "2026-12-03",
   "attribution": "Geography: Natural Earth (public domain), GeoNames (CC BY 4.0), airport-codes/OurAirports (PDDL); inherited checkpoint positions © OpenStreetMap contributors (ODbL).",
   "license": "https://thailandtransporthub.com/data/LICENSE.txt",
   "note": "Geographic area references and schematic connections, not boarding entrances, current passenger services, fares or border permission.",
@@ -472,10 +472,10 @@
         "fr": "Kanchanaburi",
         "de": "Kanchanaburi",
         "es": "Kanchanaburi",
-        "ja": "カンチャナブリ",
-        "ko": "깐짜나부리",
+        "ja": "カンチャナブリー",
+        "ko": "칸차나부리",
         "ru": "Канчанабури",
-        "zh": "北碧"
+        "zh": "北碧府"
       },
       "type": "city",
       "lat": 14.01742,
@@ -2888,6 +2888,17 @@
       "id": "bangkok--pattaya--road",
       "from": "bangkok",
       "to": "pattaya",
+      "via": [],
+      "mode": "road",
+      "geometry": "schematic-corridor",
+      "sourceIds": [
+        "map-natural-earth-places"
+      ]
+    },
+    {
+      "id": "bangkok--kanchanaburi--road",
+      "from": "bangkok",
+      "to": "kanchanaburi",
       "via": [],
       "mode": "road",
       "geometry": "schematic-corridor",
