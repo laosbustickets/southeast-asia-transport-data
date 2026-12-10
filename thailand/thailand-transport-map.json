@@ -1,6 +1,6 @@
 {
   "name": "Thailand transport map geographic data",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-10",
   "attribution": "Geography: Natural Earth (public domain), GeoNames (CC BY 4.0), airport-codes/OurAirports (PDDL); inherited checkpoint positions © OpenStreetMap contributors (ODbL).",
   "license": "https://thailandtransporthub.com/data/LICENSE.txt",
   "note": "Geographic area references and schematic connections, not boarding entrances, current passenger services, fares or border permission.",
@@ -1123,6 +1123,26 @@
       "coordinateRole": "area-reference",
       "sourceIds": [
         "map-geonames"
+      ]
+    },
+    {
+      "id": "langkawi",
+      "name": {
+        "en": "Langkawi",
+        "fr": "Langkawi",
+        "de": "Langkawi",
+        "es": "Langkawi",
+        "ja": "ランカウイ",
+        "ko": "랑카위",
+        "ru": "Лангкави",
+        "zh": "蘭卡威"
+      },
+      "type": "city",
+      "lat": 6.35,
+      "lon": 99.8,
+      "coordinateRole": "area-reference",
+      "sourceIds": [
+        "map-wikidata-langkawi"
       ]
     },
     {
@@ -2797,6 +2817,17 @@
       ]
     },
     {
+      "id": "koh-lipe--langkawi--ferry",
+      "from": "koh-lipe",
+      "to": "langkawi",
+      "via": [],
+      "mode": "ferry",
+      "geometry": "schematic-corridor",
+      "sourceIds": [
+        "map-bundhaya"
+      ]
+    },
+    {
       "id": "ao-nang--koh-lanta--ferry",
       "from": "ao-nang",
       "to": "koh-lanta",
@@ -2899,6 +2930,17 @@
       "id": "bangkok--kanchanaburi--road",
       "from": "bangkok",
       "to": "kanchanaburi",
+      "via": [],
+      "mode": "road",
+      "geometry": "schematic-corridor",
+      "sourceIds": [
+        "map-natural-earth-places"
+      ]
+    },
+    {
+      "id": "bangkok--trat--road",
+      "from": "bangkok",
+      "to": "trat",
       "via": [],
       "mode": "road",
       "geometry": "schematic-corridor",
@@ -3105,6 +3147,17 @@
       ]
     },
     {
+      "id": "trat--koh-chang--ferry",
+      "from": "trat",
+      "to": "koh-chang",
+      "via": [],
+      "mode": "ferry",
+      "geometry": "schematic-corridor",
+      "sourceIds": [
+        "map-siamrath-koh-chang-ferry"
+      ]
+    },
+    {
       "id": "koh-phi-phi--koh-lanta--ferry",
       "from": "koh-phi-phi",
       "to": "koh-lanta",
@@ -3200,6 +3253,15 @@
       "id": "map-osm-places",
       "url": "https://www.openstreetmap.org/node/262585787",
       "license": "ODbL-1.0"
+    },
+    {
+      "id": "map-wikidata-langkawi",
+      "url": "https://www.wikidata.org/wiki/Q273303",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "map-siamrath-koh-chang-ferry",
+      "url": "https://siamrath.co.th/regional/news/140231"
     }
   ]
 }

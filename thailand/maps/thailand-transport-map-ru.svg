@@ -3,7 +3,7 @@
 <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8IS0tIFNpbXBsaWZpZWQgVGhhaWxhbmQgVHJhbnNwb3J0IEh1YiBpY29uIGZvciBmYXZpY29ucyBhbmQgYXBwIGljb25zIChvd25lciwgMTggT2N0b2JlciAyMDI2KToKICAgICAgIHRoZSBsb2dvJ3MgZ29sZCB0ZW1wbGUgc3BpcmUgYW5kIFRoYWktZmxhZyB3YXZlIG9uIHRoZSBuYXZ5IGdyb3VuZCwgYm9sZCBlbm91Z2ggdG8gcmVhZCBhdCAxNnB4LiAtLT4KICA8ZGVmcz4KICAgIDxjbGlwUGF0aCBpZD0iciI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTUiLz48L2NsaXBQYXRoPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI0ZGQzkzQyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNFMjlBMDAiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxnIGNsaXAtcGF0aD0idXJsKCNyKSI+CiAgICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIGZpbGw9IiMwNTI0NDMiLz4KICAgIDwhLS0gc2lkZSBzcGlyZXMgLS0+CiAgICA8cGF0aCBkPSJNMTQuNSA0MyBMMTggMjYgTDIxLjUgNDMgWiIgZmlsbD0idXJsKCNnKSIvPgogICAgPHBhdGggZD0iTTQyLjUgNDMgTDQ2IDI2IEw0OS41IDQzIFoiIGZpbGw9InVybCgjZykiLz4KICAgIDwhLS0gY2VudHJhbCBjaGVkaSAtLT4KICAgIDxwYXRoIGQ9Ik0zMiA1IEwzNS40IDE5IEwzOC44IDIyLjYgTDM3LjggMjYuNiBMNDIuNSA0MyBMMjEuNSA0MyBMMjYuMiAyNi42IEwyNS4yIDIyLjYgTDI4LjYgMTkgWiIgZmlsbD0idXJsKCNnKSIvPgogICAgPCEtLSBUaGFpLWZsYWcgd2F2ZTogd2hpdGUsIHJlZCwgdGhlbiB0aGUgbmF2eSBncm91bmQgLS0+CiAgICA8cGF0aCBkPSJNLTIgNDcgQzE0IDM4IDM4IDM4IDY2IDQ1IEw2NiA1MiBDNDAgNDUgMTYgNDYgLTIgNTUgWiIgZmlsbD0iI0ZGRkZGRiIvPgogICAgPHBhdGggZD0iTS0yIDU1IEMxNiA0NiA0MCA0NSA2NiA1MiBMNjYgNTggQzQyIDUyIDE4IDUzIC0yIDYyIFoiIGZpbGw9IiNFNDAwMkIiLz4KICA8L2c+Cjwvc3ZnPgo=" x="24" y="20" width="30" height="30"/>
 <text x="64" y="40" font-size="14.5" font-weight="700" fill="#14243A">thailandtransporthub<tspan fill="#C8323B">.com</tspan></text>
 <text x="736" y="30" font-size="9.5" font-weight="700" text-anchor="end" letter-spacing="1.4" fill="#6A798B">ОБНОВЛЕНО</text>
-<text x="736" y="50" font-size="15" font-weight="700" text-anchor="end" fill="#14243A">5 декабря 2026 г.</text>
+<text x="736" y="50" font-size="15" font-weight="700" text-anchor="end" fill="#14243A">10 декабря 2026 г.</text>
 <text x="24" y="84" font-size="27" font-weight="700" letter-spacing="-0.3" fill="#14243A">Карта транспорта Таиланда</text>
 <text x="24" y="104" font-size="13" font-weight="400" fill="#4B5C70">Главные дороги, железные дороги и паромы, аэропорты и пограничные переходы</text>
 <g clip-path="url(#mc)">
@@ -16,7 +16,7 @@
 <text x="549.7" y="614.5" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="4.2" fill="#9AA8B8">КАМБОДЖА</text>
 <text x="399.1" y="1078.9" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="3.08" fill="#9AA8B8">МАЛАЙЗИЯ</text>
 <text x="376.9" y="770.8" font-size="12" font-weight="400" text-anchor="middle" letter-spacing="0.6" fill="#5F82A6" font-style="italic">Сиамский залив</text>
-<text x="161.3" y="1049.4" font-size="12" font-weight="400" text-anchor="middle" letter-spacing="0.6" fill="#5F82A6" font-style="italic">Андаманское море</text>
+<text x="161.3" y="1059.4" font-size="12" font-weight="400" text-anchor="middle" letter-spacing="0.6" fill="#5F82A6" font-style="italic">Андаманское море</text>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFFFF">
 <path d="M215.3,234.7L267.5,162" stroke-width="6.2"/>
 <path d="M215.3,234.7L182,198.2" stroke-width="6.2"/>
@@ -25,6 +25,7 @@
 <path d="M262.9,350.6L266,346.2L267.9,341.5L268.5,336.4L267.8,331" stroke-width="6.2"/>
 <path d="M309.9,559.3L345.1,576L332.7,611.2" stroke-width="6.2"/>
 <path d="M309.9,559.3L303.8,551.8L297.2,545.9L290.1,541.5L282.7,538.6L274.8,537.3L266.5,537.4L257.8,539.2L248.7,542.4" stroke-width="6.2"/>
+<path d="M309.9,559.3L328.3,567.5L345.7,576.8L362.4,587.2L378.2,598.6L393.2,611.2L407.3,624.8L420.6,639.5L433,655.2" stroke-width="6.2"/>
 <path d="M237.5,849.1L259.2,838.7" stroke-width="6.2"/>
 <path d="M237.5,849.1L178.3,928.5" stroke-width="6.2"/>
 <path d="M237.5,849.1L211.1,917.6" stroke-width="6.2"/>
@@ -51,9 +52,11 @@
 <path d="M178.3,928.5L190.3,933.6L203,936.8" stroke-width="5.6"/>
 <path d="M203,936.8L206.3,926.9L211.1,917.6" stroke-width="5.6"/>
 <path d="M261.2,992L252.8,995.5L245.6,1000.4L239.8,1006.8L235.2,1014.7" stroke-width="5.6"/>
+<path d="M235.2,1014.7L242.1,1019.5L249.5,1022.5L257.4,1023.9L265.9,1023.5" stroke-width="5.6"/>
 <path d="M205.1,917.7L207.4,925.9L210.7,933.7L214.8,941L220,947.9" stroke-width="5.6"/>
 <path d="M437.7,667.3L435.1,674.7L431.5,681.5" stroke-width="5.6"/>
 <path d="M437.7,667.3L435.1,674.7L431.5,681.5L433.7,686.7L436.7,691.5" stroke-width="5.6"/>
+<path d="M433,655.2L426.1,660.7L420.1,667.1" stroke-width="5.6"/>
 <path d="M203,936.8L206.7,935L210.7,933.7L214.8,941L220,947.9" stroke-width="5.6"/>
 <path d="M309.9,559.3L313.3,520.7M313.3,520.7L322.7,514.8M322.7,514.8L316.4,492.3M316.4,492.3L282.5,435M282.5,435L295,362.5M295,362.5L283.3,326.6M283.3,326.6L284.2,310.6M284.2,310.6L281.4,287.8M281.4,287.8L246.2,267.8M246.2,267.8L216.9,249.4M216.9,249.4L215.3,234.7M283.3,326.6L267.8,331M322.7,514.8L332.5,509.8M332.5,509.8L407.8,479.8M407.8,479.8L470.5,479.8M470.5,479.8L493.6,487M493.6,487L545.4,472.1M545.4,472.1L576.2,463.8M407.8,479.8L452.8,388.8M452.8,388.8L450.3,325.3M450.3,325.3L447.7,294.9M309.9,559.3L282.1,555.1M282.1,555.1L272.7,555.1M272.7,555.1L267.2,572.6M267.2,572.6L274.6,599.8M274.6,599.8L274.8,634.2M274.8,634.2L265.9,682.6M265.9,682.6L228,763.8M228,763.8L237.5,849.1M237.5,849.1L261.4,911.3M261.4,911.3L270.9,911.5M270.9,911.5L283.2,944.8M283.2,944.8L307.3,983.3M307.3,983.3L357.5,1011M357.5,1011L399.5,1043.3M272.7,555.1L248.7,542.4M248.7,542.4L220.7,528.7M272.7,555.1L286.2,513.5M261.4,911.3L254,948M254,948L248.2,957.5M270.9,911.5L276.3,895.9M307.3,983.3L298.1,1003.8M309.9,559.3L344.6,563.9M344.6,563.9L339.9,581.6M339.9,581.6L335.5,596.9M335.5,596.9L332.7,611.2M332.7,611.2L338.2,625.7M344.6,563.9L363.1,539.9M363.1,539.9L432.3,563.7M308.6,561L295.3,572.3M294.8,572.6L278.1,581.1" stroke-width="6.4"/>
 </g>
@@ -68,9 +71,11 @@
 <path d="M178.3,928.5L190.3,933.6L203,936.8" stroke="#1F7FC0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 5.5"/>
 <path d="M203,936.8L206.3,926.9L211.1,917.6" stroke="#1F7FC0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 5.5"/>
 <path d="M261.2,992L252.8,995.5L245.6,1000.4L239.8,1006.8L235.2,1014.7" stroke="#1F7FC0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 5.5"/>
+<path d="M235.2,1014.7L242.1,1019.5L249.5,1022.5L257.4,1023.9L265.9,1023.5" stroke="#1F7FC0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 5.5"/>
 <path d="M205.1,917.7L207.4,925.9L210.7,933.7L214.8,941L220,947.9" stroke="#1F7FC0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 5.5"/>
 <path d="M437.7,667.3L435.1,674.7L431.5,681.5" stroke="#1F7FC0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 5.5"/>
 <path d="M437.7,667.3L435.1,674.7L431.5,681.5L433.7,686.7L436.7,691.5" stroke="#1F7FC0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 5.5"/>
+<path d="M433,655.2L426.1,660.7L420.1,667.1" stroke="#1F7FC0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 5.5"/>
 <path d="M203,936.8L206.7,935L210.7,933.7L214.8,941L220,947.9" stroke="#1F7FC0" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 5.5"/>
 <path d="M215.3,234.7L267.5,162" stroke="#1B2A44" stroke-width="3.2" stroke-linecap="round"/>
 <path d="M215.3,234.7L182,198.2" stroke="#1B2A44" stroke-width="3.2" stroke-linecap="round"/>
@@ -79,6 +84,7 @@
 <path d="M262.9,350.6L266,346.2L267.9,341.5L268.5,336.4L267.8,331" stroke="#1B2A44" stroke-width="3.2" stroke-linecap="round"/>
 <path d="M309.9,559.3L345.1,576L332.7,611.2" stroke="#1B2A44" stroke-width="3.2" stroke-linecap="round"/>
 <path d="M309.9,559.3L303.8,551.8L297.2,545.9L290.1,541.5L282.7,538.6L274.8,537.3L266.5,537.4L257.8,539.2L248.7,542.4" stroke="#1B2A44" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M309.9,559.3L328.3,567.5L345.7,576.8L362.4,587.2L378.2,598.6L393.2,611.2L407.3,624.8L420.6,639.5L433,655.2" stroke="#1B2A44" stroke-width="3.2" stroke-linecap="round"/>
 <path d="M237.5,849.1L259.2,838.7" stroke="#1B2A44" stroke-width="3.2" stroke-linecap="round"/>
 <path d="M237.5,849.1L178.3,928.5" stroke="#1B2A44" stroke-width="3.2" stroke-linecap="round"/>
 <path d="M237.5,849.1L211.1,917.6" stroke="#1B2A44" stroke-width="3.2" stroke-linecap="round"/>
@@ -118,14 +124,16 @@
 <line x1="302.4" y1="987.2" x2="288.7" y2="975.6" stroke="#14243A" stroke-width="1" stroke-opacity="0.6"/>
 <line x1="254.5" y1="951.4" x2="271.3" y2="958.1" stroke="#14243A" stroke-width="1" stroke-opacity="0.6"/>
 <line x1="259.2" y1="838.7" x2="228.3" y2="825.9" stroke="#6A798B" stroke-width="0.9"/>
+<line x1="282.3" y1="1006.9" x2="300.3" y2="1024.9" stroke="#6A798B" stroke-width="0.9"/>
+<line x1="254" y1="948" x2="241" y2="961" stroke="#6A798B" stroke-width="0.9"/>
 <line x1="309.9" y1="559.3" x2="335.1" y2="534.1" stroke="#6A798B" stroke-width="0.9"/>
+<line x1="332.7" y1="611.2" x2="345.8" y2="642.9" stroke="#6A798B" stroke-width="0.9"/>
 <line x1="261.4" y1="911.3" x2="284.9" y2="921" stroke="#6A798B" stroke-width="0.9"/>
 <line x1="205.1" y1="917.7" x2="195.4" y2="894.2" stroke="#6A798B" stroke-width="0.9"/>
 <line x1="407.8" y1="479.8" x2="425.7" y2="461.8" stroke="#6A798B" stroke-width="0.9"/>
-<line x1="254" y1="948" x2="241" y2="961" stroke="#6A798B" stroke-width="0.9"/>
 <line x1="313.3" y1="520.7" x2="300.3" y2="507.7" stroke="#6A798B" stroke-width="0.9"/>
 <line x1="576.2" y1="463.8" x2="569.2" y2="446.8" stroke="#6A798B" stroke-width="0.9"/>
-<line x1="437.7" y1="667.3" x2="454.7" y2="660.3" stroke="#6A798B" stroke-width="0.9"/>
+<line x1="437.7" y1="667.3" x2="463.1" y2="667.3" stroke="#6A798B" stroke-width="0.9"/>
 <line x1="431.5" y1="681.5" x2="431.5" y2="714.9" stroke="#6A798B" stroke-width="0.9"/>
 <line x1="220" y1="947.9" x2="196.5" y2="957.6" stroke="#6A798B" stroke-width="0.9"/>
 <circle cx="309.9" cy="559.3" r="5.6" fill="#FFFFFF" stroke="#14243A" stroke-width="1.9"/><circle cx="309.9" cy="559.3" r="2.5" fill="#14243A"/>
@@ -172,6 +180,7 @@
 <circle cx="203" cy="936.8" r="3.4" fill="#FFFFFF" stroke="#4B5C70" stroke-width="1.5"/>
 <circle cx="220" cy="947.9" r="3.4" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
 <circle cx="235.2" cy="1014.7" r="3.4" fill="#FFFFFF" stroke="#4B5C70" stroke-width="1.5"/>
+<circle cx="265.9" cy="1023.5" r="3.4" fill="#FFFFFF" stroke="#4B5C70" stroke-width="1.5"/>
 <circle cx="220.7" cy="528.7" r="3.4" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
 <circle cx="278.1" cy="581.1" r="3.4" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
 <circle cx="205.1" cy="917.7" r="3.4" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
@@ -211,8 +220,12 @@
 <circle cx="403.3" cy="1034.1" r="7.8" fill="#7B2E8E" stroke="#FFFFFF" stroke-width="1.4"/><text x="403.3" y="1037.3" text-anchor="middle" font-size="9" font-weight="700" fill="#FFFFFF">14</text>
 <text x="216.2" y="934.4" font-size="14.5" font-weight="700" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" data-on-line="1">Краби</text>
 <text x="228.3" y="823.4" font-size="11.5" font-weight="500" text-anchor="end" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Донсак</text>
+<text x="300.3" y="1034.1" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Сатун</text>
+<text x="261.3" y="1037.2" font-size="11.5" font-weight="500" text-anchor="end" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Лангкави</text>
+<text x="256.7" y="984.9" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Пак Бара</text>
+<text x="241" y="970.2" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Транг</text>
 <text x="335.1" y="530.4" font-size="17" font-weight="700" letter-spacing="0.6" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">БАНГКОК</text>
-<text x="340" y="615.4" font-size="14.5" font-weight="700" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Паттайя</text>
+<text x="345.8" y="654.5" font-size="14.5" font-weight="700" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Паттайя</text>
 <text x="225.6" y="238.9" font-size="14.5" font-weight="700" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Чиангмай</text>
 <text x="283.7" y="799.2" font-size="14.5" font-weight="700" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Панган</text>
 <text x="284.5" y="841.4" font-size="14.5" font-weight="700" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Самуи</text>
@@ -221,11 +234,9 @@
 <text x="284.9" y="930.2" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Тхунг-Сонг</text>
 <text x="195.4" y="891.7" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Ао Нанг</text>
 <text x="425.7" y="459.3" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Накхонратчасима</text>
-<text x="241" y="970.2" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Транг</text>
 <text x="308.4" y="160.6" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Чианг-Конг</text>
 <text x="308.4" y="172.5" font-size="11.5" font-weight="500" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Хуайсай</text>
 <text x="300.3" y="505.1" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Аюттхая</text>
-<text x="279.9" y="1022" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Сатун</text>
 <text x="566.6" y="337.6" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Накхонпханом</text>
 <text x="566.6" y="349.4" font-size="11.5" font-weight="500" text-anchor="end" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Тхакхек</text>
 <text x="242.8" y="554.1" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Канчанабури</text>
@@ -234,11 +245,11 @@
 <text x="260.4" y="365.7" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Сукхотай</text>
 <text x="569.2" y="444.3" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Убонратчатхани</text>
 <text x="246.2" y="861.9" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Сураттхани</text>
-<text x="256.7" y="984.9" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Пак Бара</text>
+<text x="436.8" y="556.6" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Араньяпратет</text>
+<text x="438.9" y="650.2" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Трат</text>
 <text x="261.4" y="334.3" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Саванкхалок</text>
 <text x="223.5" y="777.5" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Чумпхон</text>
 <text x="322.3" y="487.3" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Лопбури</text>
-<text x="427.7" y="577.4" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Араньяпратет</text>
 <text x="466" y="493.5" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Бурирам</text>
 <text x="282.7" y="899.2" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Накхонситхаммарат</text>
 <text x="454.1" y="291.8" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Нонгкхай</text>
@@ -246,7 +257,6 @@
 <text x="252.1" y="262.8" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Лампанг</text>
 <text x="430.8" y="703.1" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Ко Куд</text>
 <text x="363.4" y="1006" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Яла</text>
-<text x="428.5" y="648.2" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Трат</text>
 <text x="575.9" y="392.6" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Мукдахан</text>
 <text x="575.9" y="404.5" font-size="11.5" font-weight="500" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Саваннакхет</text>
 <text x="301.4" y="365.8" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Пхитсанулок</text>
@@ -256,15 +266,15 @@
 <text x="499" y="276.9" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Буэнгкан</text>
 <text x="456.2" y="320.3" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Удонтхани</text>
 <text x="281.2" y="637.5" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Хуахин</text>
+<text x="413.7" y="670.4" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Ко Чанг</text>
 <text x="226.6" y="523.8" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Намток</text>
 <text x="288.9" y="438.3" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Накхонсаван</text>
 <text x="272.3" y="685.9" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Прачуапкхирикхан</text>
-<text x="413.7" y="670.4" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Ко Чанг</text>
 <text x="187.9" y="193.3" font-size="11.5" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Пай</text>
-<text x="454.7" y="657.8" font-size="11.5" font-weight="500" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Лэмсок</text>
+<text x="463.1" y="670.7" font-size="11.5" font-weight="500" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Лэмсок</text>
 <text x="636.3" y="487.7" font-size="11.5" font-weight="500" text-anchor="middle" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Паксе</text>
 <text x="431.5" y="724.1" font-size="11.5" font-weight="500" text-anchor="middle" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Ко Мак</text>
-<text x="229.3" y="1026.4" font-size="11.5" font-weight="500" text-anchor="end" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Ко Липе</text>
+<text x="232.7" y="1006.3" font-size="11.5" font-weight="500" text-anchor="end" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Ко Липе</text>
 <text x="198.5" y="950.5" font-size="11.5" font-weight="500" text-anchor="end" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Пхи-Пхи</text>
 <text x="171" y="932.7" font-size="14.5" font-weight="700" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Пхукет</text>
 <text x="196.5" y="966.8" font-size="11.5" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Ко Ланта</text>

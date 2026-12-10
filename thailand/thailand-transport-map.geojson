@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "name": "Thailand transport map geographic data",
-  "dateModified": "2026-12-03",
+  "dateModified": "2026-12-10",
   "attribution": "Geography: Natural Earth (public domain), GeoNames (CC BY 4.0), airport-codes/OurAirports (PDDL); inherited checkpoint positions © OpenStreetMap contributors (ODbL).",
   "license": "https://thailandtransporthub.com/data/LICENSE.txt",
   "note": "Geographic area references and schematic connections, not boarding entrances, current passenger services, fares or border permission.",
@@ -1067,6 +1067,25 @@
         "coordinateRole": "area-reference",
         "sourceIds": [
           "map-geonames"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.8,
+          6.35
+        ]
+      },
+      "properties": {
+        "id": "langkawi",
+        "name": "Langkawi",
+        "kind": "city",
+        "coordinateRole": "area-reference",
+        "sourceIds": [
+          "map-wikidata-langkawi"
         ]
       }
     },
@@ -3697,6 +3716,34 @@
         "type": "LineString",
         "coordinates": [
           [
+            99.30316,
+            6.49082
+          ],
+          [
+            99.8,
+            6.35
+          ]
+        ]
+      },
+      "properties": {
+        "id": "koh-lipe--langkawi--ferry",
+        "from": "koh-lipe",
+        "to": "langkawi",
+        "via": [],
+        "mode": "ferry",
+        "geometry": "schematic-corridor",
+        "sourceIds": [
+          "map-bundhaya"
+        ],
+        "kind": "schematic-connection"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
             98.81567,
             8.0509
           ],
@@ -3962,6 +4009,34 @@
         "id": "bangkok--kanchanaburi--road",
         "from": "bangkok",
         "to": "kanchanaburi",
+        "via": [],
+        "mode": "road",
+        "geometry": "schematic-corridor",
+        "sourceIds": [
+          "map-natural-earth-places"
+        ],
+        "kind": "schematic-connection"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            100.5147,
+            13.75194
+          ],
+          [
+            102.509,
+            12.237
+          ]
+        ]
+      },
+      "properties": {
+        "id": "bangkok--trat--road",
+        "from": "bangkok",
+        "to": "trat",
         "via": [],
         "mode": "road",
         "geometry": "schematic-corridor",
@@ -4471,6 +4546,34 @@
         "geometry": "schematic-corridor",
         "sourceIds": [
           "map-boonsiri"
+        ],
+        "kind": "schematic-connection"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            102.509,
+            12.237
+          ],
+          [
+            102.29947,
+            12.04888
+          ]
+        ]
+      },
+      "properties": {
+        "id": "trat--koh-chang--ferry",
+        "from": "trat",
+        "to": "koh-chang",
+        "via": [],
+        "mode": "ferry",
+        "geometry": "schematic-corridor",
+        "sourceIds": [
+          "map-siamrath-koh-chang-ferry"
         ],
         "kind": "schematic-connection"
       }
