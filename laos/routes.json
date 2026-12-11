@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "verified": "2026-12-09",
+    "verified": "2026-12-11",
     "deeplinkPattern": "https://laosbustickets.com/go/{from}-{to}{suffix}",
     "deeplinkNote": "bookingUrl and reverseBookingUrl are this site's own booking links for the route in each direction.",
     "note": "'bookable: false' means no bookable online inventory on any of several future dates checked, spread over weeks; the route stays listed as a real option with no booking link. A route that sells on any checked date stays bookable. fromLAK is an indicative 'from' fare snapshot in LAK, taken on the verified date, for sanity-checking only; never publish it as a fixed fare.",
@@ -927,6 +927,32 @@
       "pageUrl": "https://laosbustickets.com/thakhek-bus-tickets/",
       "bookingUrl": "https://laosbustickets.com/go/vientiane-thakhek",
       "reverseBookingUrl": "https://laosbustickets.com/go/thakhek-vientiane"
+    },
+    {
+      "name": "Vientiane to Savannakhet",
+      "from": "Vientiane",
+      "to": "Savannakhet",
+      "country": "domestic",
+      "duration": "PT9H",
+      "durationText": "approx 9 hrs, usually overnight",
+      "fromLAK": 462500,
+      "modes": [
+        "bus",
+        "flight"
+      ],
+      "bookable": true,
+      "editorialNote": "Most sleepers leave the Southern Bus Station at 20:00 and reach Savannakhet's bus station around 05:00.",
+      "verified": "2026-12-11",
+      "sources": [
+        {
+          "name": "Wikivoyage: Savannakhet",
+          "url": "https://en.wikivoyage.org/wiki/Savannakhet",
+          "for": "bus station location"
+        }
+      ],
+      "pageUrl": "https://laosbustickets.com/savannakhet-bus-tickets/",
+      "bookingUrl": "https://laosbustickets.com/go/vientiane-savannakhet",
+      "reverseBookingUrl": "https://laosbustickets.com/go/savannakhet-vientiane"
     },
     {
       "name": "Luang Prabang to Vang Vieng",

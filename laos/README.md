@@ -1,6 +1,6 @@
 # Laos Bus Tickets, open data
 
-Verified 2026-12-09 (checkpoints.json) and 2026-12-09 (routes.json). The files here are exactly what this site's own pages
+Verified 2026-12-09 (checkpoints.json) and 2026-12-11 (routes.json). The files here are exactly what this site's own pages
 are generated from, republished as-is so they can be linked to, diffed over time, or
 used directly rather than scraped. Both JSON files carry schema.org Dataset markup on
 their own canonical page (/laos-border-checkpoints/ and /routes/ respectively), and
