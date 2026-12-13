@@ -18,18 +18,53 @@ const say = (s) => { console.log(s); log.push(s); };
    Philippines mid-upload and for Indonesia at its first call): one request every 600 ms, retries in pace.mjs. */
 const zfetch = pacer(600, { label: 'zenodo' });
 
-async function api(method, path, body, type = 'application/json') {
+async function api(method, path, body, type = 'application/json', { retry5xx = true } = {}) {
   /* Zenodo turns away requests without a User-Agent (HTTP 403). */
   /* Record and draft endpoints answer in the InvenioRDM format; file endpoints only in plain JSON. */
   const accept = path.includes('/files') ? 'application/json' : 'application/vnd.inveniordm.v1+json';
   const headers = { Accept: accept, 'User-Agent': 'southeast-asia-transport-data (+https://github.com/laosbustickets/southeast-asia-transport-data)' };
   if (TOKEN) headers.Authorization = `Bearer ${TOKEN}`;
   if (body !== undefined) headers['Content-Type'] = type;
-  const r = await zfetch(API + path, { method, headers, body: body === undefined ? undefined : type === 'application/json' ? JSON.stringify(body) : body });
+  const r = await zfetch(API + path, { method, headers, body: body === undefined ? undefined : type === 'application/json' ? JSON.stringify(body) : body }, { retry5xx });
   const text = await r.text();
   const json = text ? (() => { try { return JSON.parse(text); } catch { return text; } })() : null;
-  if (!r.ok) throw new Error(`${method} ${path}: HTTP ${r.status} ${typeof json === 'string' ? json.slice(0, 300) : JSON.stringify(json).slice(0, 300)}`);
+  if (!r.ok) { const e = new Error(`${method} ${path}: HTTP ${r.status} ${typeof json === 'string' ? json.slice(0, 300) : JSON.stringify(json).slice(0, 300)}`); e.status = r.status; throw e; }
   return json;
+}
+
+const sleep = (ms) => new Promise((ok) => setTimeout(ok, ms));
+/* One file into a draft. A 504 on the content PUT (indonesia, 12 Dec 2026) can mean Zenodo is still storing the
+   bytes: sending them again gets HTTP 400 "File ... is already being uploaded". So the upload is never re-sent
+   blind: after a 5xx or that 400, wait, then commit if the stored file has the right checksum; otherwise delete
+   the entry, declare it again and upload once more (three tries). */
+async function upload(id, f) {
+  const path = `/records/${id}/draft/files/${encodeURIComponent(f.key)}`;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      await api('PUT', `${path}/content`, f.buf, 'application/octet-stream', { retry5xx: false });
+    } catch (e) {
+      if (!(e.status >= 500 || (e.status === 400 && /already being uploaded/i.test(e.message)))) throw e;
+      say(`${f.key}: ${e.message.slice(0, 120)}; checking the file in the draft`);
+      for (let i = 0; i < 6; i++) {
+        await sleep(20000);
+        const entry = await api('GET', path).catch(() => null);
+        if (entry && entry.status === 'completed' && entry.checksum === `md5:${f.md5}`) return;
+        const c = await api('POST', `${path}/commit`).catch(() => null);
+        if (c && c.checksum === `md5:${f.md5}`) return;
+      }
+      if (attempt >= 3) throw new Error(`${f.key}: upload failed three times (${e.message.slice(0, 120)})`);
+      say(`${f.key}: not stored, deleting the entry and uploading again`);
+      await api('DELETE', path).catch(() => null);
+      await api('POST', `/records/${id}/draft/files`, [{ key: f.key }]);
+      continue;
+    }
+    const c = await api('POST', `${path}/commit`);
+    if (c.checksum === `md5:${f.md5}`) return;
+    if (attempt >= 3) throw new Error(`${f.key}: checksum ${c.checksum} != md5:${f.md5}`);
+    say(`${f.key}: checksum ${c.checksum} != md5:${f.md5}, uploading again`);
+    await api('DELETE', path).catch(() => null);
+    await api('POST', `/records/${id}/draft/files`, [{ key: f.key }]);
+  }
 }
 
 const md5 = (buf) => createHash('md5').update(buf).digest('hex');
@@ -89,11 +124,7 @@ for (const d of datasets) {
     const existing = (await api('GET', `/records/${id}/draft/files`)).entries || [];
     for (const e of existing) await api('DELETE', `/records/${id}/draft/files/${encodeURIComponent(e.key)}`);
     await api('POST', `/records/${id}/draft/files`, local.map((f) => ({ key: f.key })));
-    for (const f of local) {
-      await api('PUT', `/records/${id}/draft/files/${encodeURIComponent(f.key)}/content`, f.buf, 'application/octet-stream');
-      const c = await api('POST', `/records/${id}/draft/files/${encodeURIComponent(f.key)}/commit`);
-      if (c.checksum !== `md5:${f.md5}`) throw new Error(`${f.key}: checksum ${c.checksum} != md5:${f.md5}`);
-    }
+    for (const f of local) await upload(id, f);
     await api('POST', `/records/${id}/draft/pids/doi`).catch(() => null);
     const pub = await api('POST', `/records/${id}/draft/actions/publish`);
     say(`${d.id}: published version ${today}, record ${pub.id}, DOI ${pub.pids?.doi?.identifier} (all versions: ${d.zenodo.conceptDoi})`);
