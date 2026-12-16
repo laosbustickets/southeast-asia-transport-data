@@ -2,7 +2,7 @@
 <rect width="1100" height="843.8" fill="#FFFFFF"/>
 <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjEwMDAiIHZpZXdCb3g9IjAgMCAxMDAwIDEwMDAiPgogIDxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjkyMCIgaGVpZ2h0PSI5MjAiIHJ4PSIxMTAiIGZpbGw9IiMxNjNCNzAiLz4KICA8cGF0aCBkPSJNNDAgMzMwaDkyMHYyOTBINDB6IiBmaWxsPSIjQ0YyMDM4Ii8+CiAgPGcgZmlsbD0iI0ZGRkZGRiI+CiAgICA8cGF0aCBkPSJNMjgyIDU1M3YtOTFoLTI4bDQzLTQ0di0zNWgxOXYtMjRoMjB2LTMyaDIwdjMyaDIwdjI0aDE5djM1bDQzIDQ0aC0yOHY5MXpNNTYyIDU1M3YtOTFoLTI4bDQzLTQ0di0zNWgxOXYtMjRoMjB2LTMyaDIwdjMyaDIwdjI0aDE5djM1bDQzIDQ0aC0yOHY5MXoiLz4KICAgIDxwYXRoIGQ9Ik00MTggNTUzVjM5N2gtMzJsNDItNDR2LTM3aDI0di0zMWgyNXYtMzZoMTN2LTI5aDIwdjI5aDEzdjM2aDI1djMxaDI0djM3bDQyIDQ0aC0zMnYxNTZ6Ii8+CiAgICA8cGF0aCBkPSJNMjM3IDUzOWg1MjZ2MzRIMjM3ek0yMTcgNTg0aDU2NnYyNEgyMTd6Ii8+CiAgICA8cGF0aCBkPSJNMzA1IDgyOWM2Mi04MiAxMTEtMTU2IDE0Ny0yMzVoMzRjLTI3IDg4LTYxIDE2Ny0xMDIgMjM1ek02OTUgODI5Yy02Mi04Mi0xMTEtMTU2LTE0Ny0yMzVoLTM0YzI3IDg4IDYxIDE2NyAxMDIgMjM1eiIvPgogIDwvZz4KICA8cGF0aCBkPSJNNDgxIDQ3OWExOSAxOSAwIDAgMSAzOCAwdjc0aC0zOHoiIGZpbGw9IiNDRjIwMzgiLz4KPC9zdmc+Cg==" x="28" y="34.3" width="30" height="30"/>
 <text x="68" y="54.4" font-size="15.5" font-weight="700" fill="#14243A">cambodiatransportguide<tspan fill="#CF2038">.com</tspan></text>
-<text x="28" y="162.6" font-size="10" font-weight="700" letter-spacing="1.4" fill="#6A798B">UPDATED<tspan dx="8" font-size="16" letter-spacing="0" fill="#14243A">10 December 2026</tspan></text>
+<text x="28" y="162.6" font-size="10" font-weight="700" letter-spacing="1.4" fill="#6A798B">UPDATED<tspan dx="8" font-size="16" letter-spacing="0" fill="#14243A">16 December 2026</tspan></text>
 <text x="28" y="98.4" font-size="30" font-weight="700" letter-spacing="-0.3" fill="#14243A">Cambodia transport map</text>
 <text x="28" y="118.4" font-size="14.5" font-weight="400" fill="#4B5C70">Buses, trains, ferries and border</text>
 <text x="28" y="138.6" font-size="14.5" font-weight="400" fill="#4B5C70">crossings in and around Cambodia</text>
@@ -25,7 +25,7 @@
 <text x="505.9" y="231.2" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="3.3600000000000003" fill="#9AA8B8">LAOS</text>
 <text x="133.5" y="774.3" font-size="13.5" font-weight="400" text-anchor="middle" letter-spacing="0.6" fill="#5F82A6" font-style="italic">Gulf of Thailand</text>
 <text x="286.8" y="414.2" font-size="13.5" font-weight="400" text-anchor="middle" letter-spacing="0.6" fill="#5F82A6" font-style="italic">Tonlé Sap</text>
-<text x="562.7" y="439.7" font-size="12.5" font-weight="400" text-anchor="middle" letter-spacing="0.5" fill="#5F82A6" font-style="italic" transform="rotate(50 562.7 435.4)">Mekong</text>
+<text x="572.7" y="404.3" font-size="12.5" font-weight="400" text-anchor="middle" letter-spacing="0.5" fill="#5F82A6" font-style="italic" transform="rotate(83.5 572.7 399.9)">Mekong</text>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFFFF">
 <path d="M231.6,723.7L224.3,722.1L216.9,721.1L209.5,720.6L202,720.7" stroke-width="6.3"/>
 <path d="M231.6,723.7L220.2,729.3L208,733.1" stroke-width="6.3"/>
@@ -38,6 +38,9 @@
 <path d="M278.4,360.5L192.2,395.4" stroke-width="7"/>
 <path d="M417.3,600.5L407.7,581.7L397.4,563.7L386.4,546.4L377,533.2L364.8,517.3L351.8,502.1L341,490.5L326.8,476.8L311.9,463.7L296.3,451.5L280,440L263,429.2L245.4,419.3L227,410L208,401.6L192.2,395.4" stroke-width="7"/>
 <path d="M320.5,728.1L326.9,730.1L332,733.5L335.6,738.4L337.9,744.8" stroke-width="7"/>
+<path d="M417.3,600.5L560.8,477.5" stroke-width="7"/>
+<path d="M278.4,360.5L560.8,477.5" stroke-width="7"/>
+<path d="M560.8,477.5L554.4,337.7" stroke-width="7"/>
 <path d="M278.4,360.5L554.4,337.7" stroke-width="7"/>
 <path d="M417.3,600.5L439.2,567.4L458,537L475.9,506.2L494.7,471.4L510.6,439.6L525.6,407.4L539.7,374.6L554.4,337.7" stroke-width="7"/>
 <path d="M554.4,337.7L561.9,284.7" stroke-width="7"/>
@@ -64,6 +67,9 @@
 <path d="M278.4,360.5L192.2,395.4" stroke="#1B2A44" stroke-width="3.6" stroke-linecap="round"/>
 <path d="M417.3,600.5L407.7,581.7L397.4,563.7L386.4,546.4L377,533.2L364.8,517.3L351.8,502.1L341,490.5L326.8,476.8L311.9,463.7L296.3,451.5L280,440L263,429.2L245.4,419.3L227,410L208,401.6L192.2,395.4" stroke="#1B2A44" stroke-width="3.6" stroke-linecap="round"/>
 <path d="M320.5,728.1L326.9,730.1L332,733.5L335.6,738.4L337.9,744.8" stroke="#1B2A44" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M417.3,600.5L560.8,477.5" stroke="#1B2A44" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M278.4,360.5L560.8,477.5" stroke="#1B2A44" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M560.8,477.5L554.4,337.7" stroke="#1B2A44" stroke-width="3.6" stroke-linecap="round"/>
 <path d="M278.4,360.5L554.4,337.7" stroke="#00876C" stroke-width="3.6" stroke-linecap="round"/>
 <path d="M417.3,600.5L439.2,567.4L458,537L475.9,506.2L494.7,471.4L510.6,439.6L525.6,407.4L539.7,374.6L554.4,337.7" stroke="#00876C" stroke-width="3.6" stroke-linecap="round"/>
 <path d="M554.4,337.7L561.9,284.7" stroke="#00876C" stroke-width="3.6" stroke-linecap="round"/>
@@ -93,6 +99,7 @@
 <circle cx="320.5" cy="728.1" r="4.8" fill="#FFFFFF" stroke="#14243A" stroke-width="1.8"/>
 <circle cx="337.9" cy="744.8" r="3.8" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
 <circle cx="554.4" cy="337.7" r="3.8" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
+<circle cx="560.8" cy="477.5" r="3.8" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
 <circle cx="202" cy="720.7" r="3.8" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
 <circle cx="204.7" cy="731.6" r="3.8" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
 <circle cx="651.8" cy="706.3" r="4.8" fill="#FFFFFF" stroke="#4B5C70" stroke-width="1.8"/>
@@ -113,13 +120,14 @@
 <text x="198.5" y="746.2" font-size="15" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Koh Rong Samloem</text>
 <text x="221.1" y="690.7" font-size="16.5" font-weight="700" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Sihanoukville</text>
 <text x="330.9" y="714" font-size="16.5" font-weight="700" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" data-on-line="1">Kampot</text>
+<text x="433.5" y="606.2" font-size="19.5" font-weight="700" letter-spacing="0.6" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">PHNOM PENH</text>
 <text x="400.3" y="690.2" font-size="14.5" font-weight="600" fill="#C8323B" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" font-style="italic">Takeo</text>
-<text x="429.5" y="606.2" font-size="19.5" font-weight="700" letter-spacing="0.6" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">PHNOM PENH</text>
 <text x="186.7" y="386.2" font-size="16.5" font-weight="700" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Battambang</text>
 <text x="272.9" y="351.3" font-size="16.5" font-weight="700" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Siem Reap</text>
 <text x="552" y="208" font-size="14.5" font-weight="500" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Pakse</text>
 <text x="644.6" y="720.9" font-size="14.5" font-weight="500" text-anchor="end" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Ho Chi Minh City</text>
 <text x="331.6" y="759.4" font-size="15" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Kep</text>
+<text x="567.6" y="481.9" font-size="15" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Kratie</text>
 <text x="561.2" y="342" font-size="15" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Stung Treng</text>
 <text x="372.4" y="779.1" font-size="14.5" font-weight="500" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Hà</text>
 <text x="372.4" y="795.3" font-size="14.5" font-weight="500" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Tiên</text>
