@@ -850,6 +850,7 @@
       "country": "domestic",
       "duration": "PT10H",
       "durationText": "approx 10 hrs by road",
+      "cardDurationText": "1 h 46 m – 2 h 54 m by train",
       "fromLAK": 611059,
       "modes": [
         "train",
