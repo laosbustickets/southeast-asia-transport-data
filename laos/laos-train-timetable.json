@@ -8,24 +8,24 @@
  },
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "citation": "Laos Bus Tickets, \"Laos–China Railway timetable\", https://laosbustickets.com/train-tickets-laos/",
- "checkedAt": "2026-12-20T23:00:07.157Z",
+ "checkedAt": "2026-12-21T23:00:07.407Z",
  "updated": "every morning at 06:00 Laos time; if a check fails the previous timetable is kept",
  "timezones": {
   "LA": "Asia/Vientiane, UTC+7",
   "CN": "Asia/Shanghai, UTC+8 (stops in China)"
  },
  "dates": [
-  "2026-12-21",
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "summary": {
-  "trainsNorthbound": 6,
-  "trainsSouthbound": 6,
+  "trainsNorthbound": 8,
+  "trainsSouthbound": 8,
   "fastestVientianeLuangPrabangMinutes": 106,
   "slowestVientianeLuangPrabangMinutes": 174
  },
@@ -36,7 +36,6 @@
    "from": "Vientiane",
    "to": "Kunming South",
    "runsOn": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
@@ -45,13 +44,109 @@
     "2026-12-27"
    ],
    "weekdays": [
-    "Monday",
     "Tuesday",
     "Wednesday",
     "Thursday",
     "Friday",
     "Saturday",
     "Sunday"
+   ],
+   "weekdaysNotOnSaleYet": [
+    "Monday"
+   ],
+   "stops": [
+    {
+     "station": "Vientiane",
+     "code": "LAVTM",
+     "country": "LA",
+     "arrive": null,
+     "depart": "08:00",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Vang Vieng",
+     "code": "LAVOM",
+     "country": "LA",
+     "arrive": "08:52",
+     "depart": "08:55",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Luang Prabang",
+     "code": "LAVJM",
+     "country": "LA",
+     "arrive": "09:46",
+     "depart": "09:50",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Muang Xai",
+     "code": "LAVFM",
+     "country": "LA",
+     "arrive": "10:41",
+     "depart": "10:44",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Boten",
+     "code": "LAVBM",
+     "country": "LA",
+     "arrive": "11:15",
+     "depart": "12:07",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Mohan",
+     "code": "CNMHM",
+     "country": "CN",
+     "arrive": "13:19",
+     "depart": "14:11",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Xishuangbanna",
+     "code": "CNENM",
+     "country": "CN",
+     "arrive": "15:10",
+     "depart": "15:16",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Pu'er",
+     "code": "CNPEM",
+     "country": "CN",
+     "arrive": "15:56",
+     "depart": "16:00",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Yuxi",
+     "code": "CNAXM",
+     "country": "CN",
+     "arrive": "17:52",
+     "depart": "17:56",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Kunming South",
+     "code": "CNKOM",
+     "country": "CN",
+     "arrive": "18:34",
+     "depart": null,
+     "utcOffset": "+08:00"
+    }
+   ]
+  },
+  {
+   "train": "D888",
+   "direction": "northbound",
+   "from": "Vientiane",
+   "to": "Kunming South",
+   "runsOn": [
+    "2026-12-28"
+   ],
+   "weekdays": [
+    "Monday"
    ],
    "weekdaysNotOnSaleYet": [],
    "stops": [
@@ -143,19 +238,19 @@
    "from": "Vientiane",
    "to": "Boten",
    "runsOn": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "weekdays": [
-    "Monday",
     "Tuesday",
     "Wednesday",
-    "Thursday"
+    "Thursday",
+    "Friday"
    ],
    "weekdaysNotOnSaleYet": [
-    "Friday",
+    "Monday",
     "Saturday",
     "Sunday"
    ],
@@ -248,13 +343,13 @@
    "from": "Vientiane",
    "to": "Luang Prabang",
    "runsOn": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "weekdays": [
     "Monday",
@@ -299,7 +394,6 @@
    "from": "Vientiane",
    "to": "Kunming",
    "runsOn": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
@@ -308,13 +402,101 @@
     "2026-12-27"
    ],
    "weekdays": [
-    "Monday",
     "Tuesday",
     "Wednesday",
     "Thursday",
     "Friday",
     "Saturday",
     "Sunday"
+   ],
+   "weekdaysNotOnSaleYet": [
+    "Monday"
+   ],
+   "stops": [
+    {
+     "station": "Vientiane",
+     "code": "LAVTM",
+     "country": "LA",
+     "arrive": null,
+     "depart": "11:25",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Vang Vieng",
+     "code": "LAVOM",
+     "country": "LA",
+     "arrive": "12:17",
+     "depart": "12:20",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Luang Prabang",
+     "code": "LAVJM",
+     "country": "LA",
+     "arrive": "13:11",
+     "depart": "13:15",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Boten",
+     "code": "LAVBM",
+     "country": "LA",
+     "arrive": "14:31",
+     "depart": "15:25",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Mohan",
+     "code": "CNMHM",
+     "country": "CN",
+     "arrive": "16:37",
+     "depart": "17:29",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Xishuangbanna",
+     "code": "CNENM",
+     "country": "CN",
+     "arrive": "18:28",
+     "depart": "18:34",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Pu'er",
+     "code": "CNPEM",
+     "country": "CN",
+     "arrive": "19:15",
+     "depart": "19:19",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Kunming South",
+     "code": "CNKOM",
+     "country": "CN",
+     "arrive": "21:44",
+     "depart": "21:48",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Kunming",
+     "code": "CNKMM",
+     "country": "CN",
+     "arrive": "22:08",
+     "depart": null,
+     "utcOffset": "+08:00"
+    }
+   ]
+  },
+  {
+   "train": "D884",
+   "direction": "northbound",
+   "from": "Vientiane",
+   "to": "Kunming",
+   "runsOn": [
+    "2026-12-28"
+   ],
+   "weekdays": [
+    "Monday"
    ],
    "weekdaysNotOnSaleYet": [],
    "stops": [
@@ -398,13 +580,13 @@
    "from": "Vientiane",
    "to": "Boten",
    "runsOn": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "weekdays": [
     "Monday",
@@ -473,13 +655,13 @@
    "from": "Vientiane",
    "to": "Luang Prabang",
    "runsOn": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "weekdays": [
     "Monday",
@@ -532,13 +714,13 @@
    "from": "Boten",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "weekdays": [
     "Monday",
@@ -607,13 +789,13 @@
    "from": "Luang Prabang",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "weekdays": [
     "Monday",
@@ -658,7 +840,6 @@
    "from": "Kunming South",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
@@ -667,13 +848,109 @@
     "2026-12-27"
    ],
    "weekdays": [
-    "Monday",
     "Tuesday",
     "Wednesday",
     "Thursday",
     "Friday",
     "Saturday",
     "Sunday"
+   ],
+   "weekdaysNotOnSaleYet": [
+    "Monday"
+   ],
+   "stops": [
+    {
+     "station": "Kunming South",
+     "code": "CNKOM",
+     "country": "CN",
+     "arrive": null,
+     "depart": "08:08",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Yuxi",
+     "code": "CNAXM",
+     "country": "CN",
+     "arrive": "08:45",
+     "depart": "08:49",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Pu'er",
+     "code": "CNPEM",
+     "country": "CN",
+     "arrive": "10:38",
+     "depart": "10:42",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Xishuangbanna",
+     "code": "CNENM",
+     "country": "CN",
+     "arrive": "11:24",
+     "depart": "11:30",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Mohan",
+     "code": "CNMHM",
+     "country": "CN",
+     "arrive": "12:31",
+     "depart": "13:23",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Boten",
+     "code": "LAVBM",
+     "country": "LA",
+     "arrive": "12:35",
+     "depart": "13:27",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Muang Xai",
+     "code": "LAVFM",
+     "country": "LA",
+     "arrive": "13:58",
+     "depart": "14:04",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Luang Prabang",
+     "code": "LAVJM",
+     "country": "LA",
+     "arrive": "14:54",
+     "depart": "14:58",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Vang Vieng",
+     "code": "LAVOM",
+     "country": "LA",
+     "arrive": "15:49",
+     "depart": "15:52",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Vientiane",
+     "code": "LAVTM",
+     "country": "LA",
+     "arrive": "16:44",
+     "depart": null,
+     "utcOffset": "+07:00"
+    }
+   ]
+  },
+  {
+   "train": "D887",
+   "direction": "southbound",
+   "from": "Kunming South",
+   "to": "Vientiane",
+   "runsOn": [
+    "2026-12-28"
+   ],
+   "weekdays": [
+    "Monday"
    ],
    "weekdaysNotOnSaleYet": [],
    "stops": [
@@ -765,19 +1042,19 @@
    "from": "Boten",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
    ],
    "weekdays": [
-    "Monday",
     "Tuesday",
     "Wednesday",
-    "Thursday"
+    "Thursday",
+    "Friday"
    ],
    "weekdaysNotOnSaleYet": [
-    "Friday",
+    "Monday",
     "Saturday",
     "Sunday"
    ],
@@ -870,7 +1147,6 @@
    "from": "Kunming",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
@@ -879,13 +1155,109 @@
     "2026-12-27"
    ],
    "weekdays": [
-    "Monday",
     "Tuesday",
     "Wednesday",
     "Thursday",
     "Friday",
     "Saturday",
     "Sunday"
+   ],
+   "weekdaysNotOnSaleYet": [
+    "Monday"
+   ],
+   "stops": [
+    {
+     "station": "Kunming",
+     "code": "CNKMM",
+     "country": "CN",
+     "arrive": null,
+     "depart": "10:55",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Kunming South",
+     "code": "CNKOM",
+     "country": "CN",
+     "arrive": "11:14",
+     "depart": "11:20",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Pu'er",
+     "code": "CNPEM",
+     "country": "CN",
+     "arrive": "13:42",
+     "depart": "13:46",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Xishuangbanna",
+     "code": "CNENM",
+     "country": "CN",
+     "arrive": "14:30",
+     "depart": "14:36",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Mohan",
+     "code": "CNMHM",
+     "country": "CN",
+     "arrive": "15:50",
+     "depart": "16:42",
+     "utcOffset": "+08:00"
+    },
+    {
+     "station": "Boten",
+     "code": "LAVBM",
+     "country": "LA",
+     "arrive": "15:54",
+     "depart": "16:44",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Muang Xai",
+     "code": "LAVFM",
+     "country": "LA",
+     "arrive": "17:15",
+     "depart": "17:18",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Luang Prabang",
+     "code": "LAVJM",
+     "country": "LA",
+     "arrive": "18:07",
+     "depart": "18:11",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Vang Vieng",
+     "code": "LAVOM",
+     "country": "LA",
+     "arrive": "19:02",
+     "depart": "19:06",
+     "utcOffset": "+07:00"
+    },
+    {
+     "station": "Vientiane",
+     "code": "LAVTM",
+     "country": "LA",
+     "arrive": "19:59",
+     "depart": null,
+     "utcOffset": "+07:00"
+    }
+   ]
+  },
+  {
+   "train": "D883",
+   "direction": "southbound",
+   "from": "Kunming",
+   "to": "Vientiane",
+   "runsOn": [
+    "2026-12-28"
+   ],
+   "weekdays": [
+    "Monday"
    ],
    "weekdaysNotOnSaleYet": [],
    "stops": [
@@ -977,13 +1349,13 @@
    "from": "Luang Prabang",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ],
    "weekdays": [
     "Monday",
