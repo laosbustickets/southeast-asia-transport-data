@@ -8,20 +8,20 @@
  },
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "citation": "Laos Bus Tickets, \"Laos–China Railway timetable\", https://laosbustickets.com/train-tickets-laos/",
- "checkedAt": "2026-12-21T23:00:07.407Z",
+ "checkedAt": "2026-12-22T23:00:07.456Z",
  "updated": "every morning at 06:00 Laos time; if a check fails the previous timetable is kept",
  "timezones": {
   "LA": "Asia/Vientiane, UTC+7",
   "CN": "Asia/Shanghai, UTC+8 (stops in China)"
  },
  "dates": [
-  "2026-12-22",
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "summary": {
   "trainsNorthbound": 8,
@@ -36,7 +36,6 @@
    "from": "Vientiane",
    "to": "Kunming South",
    "runsOn": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
@@ -44,7 +43,6 @@
     "2026-12-27"
    ],
    "weekdays": [
-    "Tuesday",
     "Wednesday",
     "Thursday",
     "Friday",
@@ -52,7 +50,8 @@
     "Sunday"
    ],
    "weekdaysNotOnSaleYet": [
-    "Monday"
+    "Monday",
+    "Tuesday"
    ],
    "stops": [
     {
@@ -143,10 +142,12 @@
    "from": "Vientiane",
    "to": "Kunming South",
    "runsOn": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "weekdays": [
-    "Monday"
+    "Monday",
+    "Tuesday"
    ],
    "weekdaysNotOnSaleYet": [],
    "stops": [
@@ -238,20 +239,20 @@
    "from": "Vientiane",
    "to": "Boten",
    "runsOn": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "weekdays": [
-    "Tuesday",
     "Wednesday",
     "Thursday",
-    "Friday"
+    "Friday",
+    "Saturday"
    ],
    "weekdaysNotOnSaleYet": [
     "Monday",
-    "Saturday",
+    "Tuesday",
     "Sunday"
    ],
    "stops": [
@@ -343,13 +344,13 @@
    "from": "Vientiane",
    "to": "Luang Prabang",
    "runsOn": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "weekdays": [
     "Monday",
@@ -394,7 +395,6 @@
    "from": "Vientiane",
    "to": "Kunming",
    "runsOn": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
@@ -402,7 +402,6 @@
     "2026-12-27"
    ],
    "weekdays": [
-    "Tuesday",
     "Wednesday",
     "Thursday",
     "Friday",
@@ -410,7 +409,8 @@
     "Sunday"
    ],
    "weekdaysNotOnSaleYet": [
-    "Monday"
+    "Monday",
+    "Tuesday"
    ],
    "stops": [
     {
@@ -493,10 +493,12 @@
    "from": "Vientiane",
    "to": "Kunming",
    "runsOn": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "weekdays": [
-    "Monday"
+    "Monday",
+    "Tuesday"
    ],
    "weekdaysNotOnSaleYet": [],
    "stops": [
@@ -580,13 +582,13 @@
    "from": "Vientiane",
    "to": "Boten",
    "runsOn": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "weekdays": [
     "Monday",
@@ -655,13 +657,13 @@
    "from": "Vientiane",
    "to": "Luang Prabang",
    "runsOn": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "weekdays": [
     "Monday",
@@ -714,13 +716,13 @@
    "from": "Boten",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "weekdays": [
     "Monday",
@@ -789,13 +791,13 @@
    "from": "Luang Prabang",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "weekdays": [
     "Monday",
@@ -840,7 +842,6 @@
    "from": "Kunming South",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
@@ -848,7 +849,6 @@
     "2026-12-27"
    ],
    "weekdays": [
-    "Tuesday",
     "Wednesday",
     "Thursday",
     "Friday",
@@ -856,7 +856,8 @@
     "Sunday"
    ],
    "weekdaysNotOnSaleYet": [
-    "Monday"
+    "Monday",
+    "Tuesday"
    ],
    "stops": [
     {
@@ -947,10 +948,12 @@
    "from": "Kunming South",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "weekdays": [
-    "Monday"
+    "Monday",
+    "Tuesday"
    ],
    "weekdaysNotOnSaleYet": [],
    "stops": [
@@ -1042,20 +1045,20 @@
    "from": "Boten",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "weekdays": [
-    "Tuesday",
     "Wednesday",
     "Thursday",
-    "Friday"
+    "Friday",
+    "Saturday"
    ],
    "weekdaysNotOnSaleYet": [
     "Monday",
-    "Saturday",
+    "Tuesday",
     "Sunday"
    ],
    "stops": [
@@ -1147,7 +1150,6 @@
    "from": "Kunming",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
@@ -1155,7 +1157,6 @@
     "2026-12-27"
    ],
    "weekdays": [
-    "Tuesday",
     "Wednesday",
     "Thursday",
     "Friday",
@@ -1163,7 +1164,8 @@
     "Sunday"
    ],
    "weekdaysNotOnSaleYet": [
-    "Monday"
+    "Monday",
+    "Tuesday"
    ],
    "stops": [
     {
@@ -1254,10 +1256,12 @@
    "from": "Kunming",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "weekdays": [
-    "Monday"
+    "Monday",
+    "Tuesday"
    ],
    "weekdaysNotOnSaleYet": [],
    "stops": [
@@ -1349,13 +1353,13 @@
    "from": "Luang Prabang",
    "to": "Vientiane",
    "runsOn": [
-    "2026-12-22",
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
     "2026-12-26",
     "2026-12-27",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
    ],
    "weekdays": [
     "Monday",

@@ -2,7 +2,7 @@
 <rect width="1100" height="843.8" fill="#FFFFFF"/>
 <image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjEwMDAiIHZpZXdCb3g9IjAgMCAxMDAwIDEwMDAiPgogIDxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjkyMCIgaGVpZ2h0PSI5MjAiIHJ4PSIxMTAiIGZpbGw9IiMxNjNCNzAiLz4KICA8cGF0aCBkPSJNNDAgMzMwaDkyMHYyOTBINDB6IiBmaWxsPSIjQ0YyMDM4Ii8+CiAgPGcgZmlsbD0iI0ZGRkZGRiI+CiAgICA8cGF0aCBkPSJNMjgyIDU1M3YtOTFoLTI4bDQzLTQ0di0zNWgxOXYtMjRoMjB2LTMyaDIwdjMyaDIwdjI0aDE5djM1bDQzIDQ0aC0yOHY5MXpNNTYyIDU1M3YtOTFoLTI4bDQzLTQ0di0zNWgxOXYtMjRoMjB2LTMyaDIwdjMyaDIwdjI0aDE5djM1bDQzIDQ0aC0yOHY5MXoiLz4KICAgIDxwYXRoIGQ9Ik00MTggNTUzVjM5N2gtMzJsNDItNDR2LTM3aDI0di0zMWgyNXYtMzZoMTN2LTI5aDIwdjI5aDEzdjM2aDI1djMxaDI0djM3bDQyIDQ0aC0zMnYxNTZ6Ii8+CiAgICA8cGF0aCBkPSJNMjM3IDUzOWg1MjZ2MzRIMjM3ek0yMTcgNTg0aDU2NnYyNEgyMTd6Ii8+CiAgICA8cGF0aCBkPSJNMzA1IDgyOWM2Mi04MiAxMTEtMTU2IDE0Ny0yMzVoMzRjLTI3IDg4LTYxIDE2Ny0xMDIgMjM1ek02OTUgODI5Yy02Mi04Mi0xMTEtMTU2LTE0Ny0yMzVoLTM0YzI3IDg4IDYxIDE2NyAxMDIgMjM1eiIvPgogIDwvZz4KICA8cGF0aCBkPSJNNDgxIDQ3OWExOSAxOSAwIDAgMSAzOCAwdjc0aC0zOHoiIGZpbGw9IiNDRjIwMzgiLz4KPC9zdmc+Cg==" x="28" y="24" width="30" height="30"/>
 <text x="68" y="44" font-size="15.5" font-weight="700" fill="#14243A">cambodiatransportguide<tspan fill="#CF2038">.com</tspan></text>
-<text x="28" y="152.3" font-size="10" font-weight="700" letter-spacing="1.4" fill="#6A798B">ОБНОВЛЕНО<tspan dx="8" font-size="16" letter-spacing="0" fill="#14243A">16 декабря 2026 г.</tspan></text>
+<text x="28" y="152.3" font-size="10" font-weight="700" letter-spacing="1.4" fill="#6A798B">ОБНОВЛЕНО<tspan dx="8" font-size="16" letter-spacing="0" fill="#14243A">23 декабря 2026 г.</tspan></text>
 <text x="28" y="88" font-size="30" font-weight="700" letter-spacing="-0.3" fill="#14243A">Транспортная карта Камбоджи</text>
 <text x="28" y="108" font-size="14.5" font-weight="400" fill="#4B5C70">Автобусы, поезда, паромы и пограничные</text>
 <text x="28" y="128.3" font-size="14.5" font-weight="400" fill="#4B5C70">переходы в Камбодже и вокруг</text>
@@ -24,7 +24,7 @@
 <text x="674.3" y="568.1" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="4.760000000000001" fill="#9AA8B8">ВЬЕТНАМ</text>
 <text x="505.9" y="231.2" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="3.3600000000000003" fill="#9AA8B8">ЛАОС</text>
 <text x="133.5" y="774.3" font-size="13.5" font-weight="400" text-anchor="middle" letter-spacing="0.6" fill="#5F82A6" font-style="italic">Сиамский залив</text>
-<text x="291.8" y="419.2" font-size="13.5" font-weight="400" text-anchor="middle" letter-spacing="0.6" fill="#5F82A6" font-style="italic">Тонлесап</text>
+<text x="316.8" y="344.2" font-size="13.5" font-weight="400" text-anchor="middle" letter-spacing="0.6" fill="#5F82A6" font-style="italic">Тонлесап</text>
 <text x="543.9" y="434.9" font-size="12.5" font-weight="400" text-anchor="middle" letter-spacing="0.5" fill="#5F82A6" font-style="italic" transform="rotate(-82.2 543.9 430.5)">Меконг</text>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFFFF">
 <path d="M231.6,723.7L224.3,722.1L216.9,721.1L209.5,720.6L202,720.7" stroke-width="6.3"/>
@@ -41,6 +41,8 @@
 <path d="M417.3,600.5L560.8,477.5" stroke-width="7"/>
 <path d="M278.4,360.5L560.8,477.5" stroke-width="7"/>
 <path d="M560.8,477.5L554.4,337.7" stroke-width="7"/>
+<path d="M417.3,600.5L713.2,481.8" stroke-width="7"/>
+<path d="M560.8,477.5L713.2,481.8" stroke-width="7"/>
 <path d="M278.4,360.5L554.4,337.7" stroke-width="7"/>
 <path d="M417.3,600.5L439.2,567.4L458,537L475.9,506.2L494.7,471.4L510.6,439.6L525.6,407.4L539.7,374.6L554.4,337.7" stroke-width="7"/>
 <path d="M554.4,337.7L561.9,284.7" stroke-width="7"/>
@@ -70,6 +72,8 @@
 <path d="M417.3,600.5L560.8,477.5" stroke="#1B2A44" stroke-width="3.6" stroke-linecap="round"/>
 <path d="M278.4,360.5L560.8,477.5" stroke="#1B2A44" stroke-width="3.6" stroke-linecap="round"/>
 <path d="M560.8,477.5L554.4,337.7" stroke="#1B2A44" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M417.3,600.5L713.2,481.8" stroke="#1B2A44" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M560.8,477.5L713.2,481.8" stroke="#1B2A44" stroke-width="3.6" stroke-linecap="round"/>
 <path d="M278.4,360.5L554.4,337.7" stroke="#00876C" stroke-width="3.6" stroke-linecap="round"/>
 <path d="M417.3,600.5L439.2,567.4L458,537L475.9,506.2L494.7,471.4L510.6,439.6L525.6,407.4L539.7,374.6L554.4,337.7" stroke="#00876C" stroke-width="3.6" stroke-linecap="round"/>
 <path d="M554.4,337.7L561.9,284.7" stroke="#00876C" stroke-width="3.6" stroke-linecap="round"/>
@@ -81,12 +85,13 @@
 <path d="M417.3,600.5L450.8,688" stroke="#D17A00" stroke-width="3.6" stroke-linecap="round"/>
 <path d="M450.8,688L442.8,714.8" stroke="#D17A00" stroke-width="3.6" stroke-linecap="round"/>
 </g>
-<text x="244" y="546" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="9.6" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" transform="rotate(35 244 534.9)">КАМБОДЖА</text>
+<text x="238" y="504" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="9.6" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" transform="rotate(35 238 492.9)">КАМБОДЖА</text>
 <line x1="580.6" y1="666.2" x2="580.6" y2="656.2" stroke="#D17A00" stroke-width="1.3"/><circle cx="580.6" cy="666.2" r="2" fill="#D17A00"/>
 <line x1="356.3" y1="752.8" x2="363.3" y2="745.7" stroke="#D17A00" stroke-width="1.3"/><circle cx="356.3" cy="752.8" r="2" fill="#D17A00"/>
 <line x1="450.8" y1="688" x2="460.1" y2="684.1" stroke="#D17A00" stroke-width="1.3"/><circle cx="450.8" cy="688" r="2" fill="#D17A00"/>
 <line x1="561.9" y1="284.7" x2="571.1" y2="280.9" stroke="#00876C" stroke-width="1.3"/><circle cx="561.9" cy="284.7" r="2" fill="#00876C"/>
 <line x1="234.4" y1="726.5" x2="221.1" y2="694.4" stroke="#6A798B" stroke-width="0.9"/>
+<line x1="417.3" y1="600.5" x2="389.1" y2="600.5" stroke="#6A798B" stroke-width="0.9"/>
 <rect x="392" y="673.4" width="5.8" height="5.8" rx="1.2" fill="#FFFFFF" stroke="#C8323B" stroke-width="1.5"/>
 <path d="M543.3,191 L550.6,200.9 L539.7,202.8 Z" fill="#00876C" stroke="#00876C" stroke-width="1.2" stroke-linejoin="round"/>
 <circle cx="360.6" cy="758.9" r="3.3" fill="#FFFFFF" stroke="#1F7FC0" stroke-width="1.6"/>
@@ -99,6 +104,7 @@
 <circle cx="337.9" cy="744.8" r="3.8" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
 <circle cx="554.4" cy="337.7" r="3.8" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
 <circle cx="560.8" cy="477.5" r="3.8" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
+<circle cx="713.2" cy="481.8" r="3.8" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
 <circle cx="202" cy="720.7" r="3.8" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
 <circle cx="204.7" cy="731.6" r="3.8" fill="#FFFFFF" stroke="#14243A" stroke-width="1.5"/>
 <circle cx="651.8" cy="706.3" r="4.8" fill="#FFFFFF" stroke="#4B5C70" stroke-width="1.8"/>
@@ -119,14 +125,15 @@
 <text x="198.5" y="746.2" font-size="15" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Ко Ронг Самлоем</text>
 <text x="221.1" y="690.7" font-size="16.5" font-weight="700" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Сиануквиль</text>
 <text x="330.9" y="714" font-size="16.5" font-weight="700" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" data-on-line="1">Кампот</text>
-<text x="433.5" y="606.2" font-size="19.5" font-weight="700" letter-spacing="0.6" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">ПНОМПЕНЬ</text>
+<text x="556" y="494.3" font-size="15" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" data-on-line="1">Кратьэх</text>
+<text x="389.1" y="606.2" font-size="19.5" font-weight="700" text-anchor="end" letter-spacing="0.6" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">ПНОМПЕНЬ</text>
 <text x="400.3" y="690.2" font-size="14.5" font-weight="600" fill="#C8323B" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round" font-style="italic">Такео</text>
 <text x="272.9" y="351.3" font-size="16.5" font-weight="700" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Сиемреап</text>
 <text x="186.7" y="386.2" font-size="16.5" font-weight="700" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Баттамбанг</text>
 <text x="552" y="208" font-size="14.5" font-weight="500" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Паксе</text>
 <text x="644.6" y="720.9" font-size="14.5" font-weight="500" text-anchor="end" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Хошимин</text>
 <text x="331.6" y="759.4" font-size="15" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Кеп</text>
-<text x="567.6" y="481.9" font-size="15" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Кратьэх</text>
+<text x="708.4" y="473.7" font-size="15" font-weight="600" text-anchor="end" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Мондулкири</text>
 <text x="561.2" y="342" font-size="15" font-weight="600" fill="#14243A" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Стунгтренг</text>
 <text x="374.1" y="761.7" font-size="14.5" font-weight="500" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Хатьен</text>
 <text x="449.6" y="719" font-size="14.5" font-weight="500" fill="#4B5C70" paint-order="stroke" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round">Чаудок</text>
