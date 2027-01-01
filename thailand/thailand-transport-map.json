@@ -1,6 +1,6 @@
 {
   "name": "Thailand transport map geographic data",
-  "dateModified": "2026-12-23",
+  "dateModified": "2027-01-01",
   "attribution": "Geography: Natural Earth (public domain), GeoNames (CC BY 4.0), airport-codes/OurAirports (PDDL); inherited checkpoint positions © OpenStreetMap contributors (ODbL).",
   "license": "https://thailandtransporthub.com/data/LICENSE.txt",
   "note": "Geographic area references and schematic connections, not boarding entrances, current passenger services, fares or border permission.",
@@ -1655,7 +1655,7 @@
         "ja": "第1友好橋",
         "ko": "제1우정교",
         "ru": "Мост Дружбы I",
-        "zh": "第一友誼橋"
+        "zh": "第一友誼大橋"
       },
       "type": "border",
       "lat": 17.88716,
@@ -1675,7 +1675,7 @@
         "ja": "第2友好橋",
         "ko": "제2우정교",
         "ru": "Мост Дружбы II",
-        "zh": "第二友誼橋"
+        "zh": "第二友誼大橋"
       },
       "type": "border",
       "lat": 16.5996,
@@ -1695,7 +1695,7 @@
         "ja": "第3友好橋",
         "ko": "제3우정교",
         "ru": "Мост Дружбы III",
-        "zh": "第三友誼橋"
+        "zh": "第三友誼大橋"
       },
       "type": "border",
       "lat": 17.48904,
@@ -1715,7 +1715,7 @@
         "ja": "第4友好橋",
         "ko": "제4우정교",
         "ru": "Мост Дружбы IV",
-        "zh": "第四友誼橋"
+        "zh": "第四友誼大橋"
       },
       "type": "border",
       "lat": 20.21687,
@@ -1735,7 +1735,7 @@
         "ja": "第5友好橋",
         "ko": "제5우정교",
         "ru": "Мост Дружбы V",
-        "zh": "第五友誼橋"
+        "zh": "第五友誼大橋"
       },
       "type": "border",
       "lat": 18.42365,
