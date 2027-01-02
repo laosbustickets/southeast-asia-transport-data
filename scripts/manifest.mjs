@@ -25,9 +25,17 @@ export function withoutBookingLinks(buf, key = 'file') {
   if (/\/go\/|12go|sub_id=/i.test(text)) throw new Error(`${key}: a booking link is left after cleaning; add its field to BOOKING_KEYS`);
   return Buffer.from(text);
 }
+// The website's own README also describes two files that the copies do not have: those lines are left out.
+export function copyReadme(buf) {
+  const text = buf.toString('utf8').replace(/\r\n/g, '\n')
+    .replace(/^- `(?:laos-china-railway-gtfs\.zip|checkpoint-badge\.svg)`:.*\n(?:  .*\n)*/gm, '');
+  if (/gtfs|badge/i.test(text)) throw new Error('README.md: the website text changed; update copyReadme in manifest.mjs');
+  return Buffer.from(text);
+}
 // One file as every copy of the data gets it.
 export async function fetchFile(f) {
   const buf = await download(f.url);
+  if (f.copyReadme) return copyReadme(buf);
   return f.noBookingLinks ? withoutBookingLinks(buf, f.key) : buf;
 }
 
