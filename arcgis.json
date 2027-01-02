@@ -1,5 +1,5 @@
 {
- "_about": "Texts, extents and order of the ArcGIS Online items of account seatransport, applied by scripts/arcgis.mjs (owner, 2 January 2027: 7 countries, 7 backlinks, best practice). Pictures: arcgis/<country>.png, made from the plain maps by SharedData/tools/commons/arcgis-pictures.mjs. No booking or MCP links here. An empty id is filled by finding the item by its title.",
+ "_about": "Texts, extents and order of the ArcGIS Online items of account seatransport, applied by scripts/arcgis.mjs (owner, 2 January 2027: 7 countries, 7 backlinks, best practice). Pictures: arcgis/<country>.png, made from the plain maps by SharedData/tools/commons/arcgis-pictures.mjs. No booking or MCP links here. An empty id is filled by finding the item by its title. The last item is the top layer: Laos, whose border points its neighbours would hide.",
  "webmap": {
   "id": "d12d40d4e7dd4611bb5929bef92666b0",
   "title": "Transport Open Data Map: Southeast Asia and Japan (7 countries)",
@@ -24,30 +24,6 @@
   ]
  },
  "items": [
-  {
-   "country": "laos",
-   "id": "",
-   "title": "Laos Border Checkpoints Map Data (GeoJSON)",
-   "snippet": "Official Laos border checkpoints with Thailand, Vietnam, Cambodia and China, airports and railway checkpoints: hours, visa on arrival, eVisa and coordinates. From laosbustickets.com. CC BY 4.0.",
-   "description": "<p>Every checkpoint on the Lao Department of Immigration register, as points: opening hours, visa-on-arrival and eVisa status, coordinates of the border post and the date each one was verified.</p><p><strong>Source:</strong> <a href=\"https://laosbustickets.com/laos-border-checkpoints/\">the Laos border checkpoints page</a> on Laos Bus Tickets, an independent travel guide in eight languages, which keeps the current version. This copy is refreshed when the data changes. Snapshot of {today}.</p><p><strong>The same data elsewhere:</strong> <a href=\"https://github.com/laosbustickets/southeast-asia-transport-data\">GitHub</a> (synced every night), <a href=\"https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data\">Hugging Face</a>, <a href=\"https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data\">Kaggle</a>, <a href=\"https://doi.org/10.5281/zenodo.23751855\">Zenodo (DOI 10.5281/zenodo.23751855)</a>.</p><p><strong>On one map:</strong> <a href=\"https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0\">all seven countries</a>. <strong>News:</strong> <a href=\"https://x.com/seatransporthub\">@seatransporthub on X</a>.</p>",
-   "tags": [
-    "Laos",
-    "border crossings",
-    "visa",
-    "immigration checkpoints",
-    "transport",
-    "open data"
-   ],
-   "accessInformation": "Laos Bus Tickets (laosbustickets.com). Lao Department of Immigration (checkpoint register); © OpenStreetMap contributors (positions).",
-   "licenseInfo": "<p><a href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 (CC BY 4.0)</a>. Credit Laos Bus Tickets (laosbustickets.com) with a link to its page.</p><p>For information only: services, border status and visa rules change. Check the website and official sources before travelling.</p>",
-   "extent": [
-    99.9,
-    13.8,
-    107.8,
-    22.6
-   ],
-   "checkpoints": "laos/checkpoints.csv"
-  },
   {
    "country": "thailand",
    "id": "3e71b74e55be4a868cfed71bb6f30819",
@@ -175,7 +151,7 @@
   },
   {
    "country": "japan",
-   "id": "",
+   "id": "d491f93d3cf14a1aa87122a7299da6fc",
    "path": "https://japantransporthub.com/data/japan-transport/places.geojson",
    "title": "Japan Transport Map Data (GeoJSON)",
    "snippet": "Main railway stations, ferry ports, islands and villages of Japan, with the Shinkansen, train, bus and ferry connections between them. From japantransporthub.com. CC BY 4.0.",
@@ -197,6 +173,30 @@
     146.0,
     45.6
    ]
+  },
+  {
+   "country": "laos",
+   "id": "7660ae3f891d462fab4d54d5968ce2bc",
+   "title": "Laos Border Checkpoints Map Data (GeoJSON)",
+   "snippet": "Official Laos border checkpoints with Thailand, Vietnam, Cambodia and China, airports and railway checkpoints: hours, visa on arrival, eVisa and coordinates. From laosbustickets.com. CC BY 4.0.",
+   "description": "<p>Every checkpoint on the Lao Department of Immigration register, as points: opening hours, visa-on-arrival and eVisa status, coordinates of the border post and the date each one was verified.</p><p><strong>Source:</strong> <a href=\"https://laosbustickets.com/laos-border-checkpoints/\">the Laos border checkpoints page</a> on Laos Bus Tickets, an independent travel guide in eight languages, which keeps the current version. This copy is refreshed when the data changes. Snapshot of {today}.</p><p><strong>The same data elsewhere:</strong> <a href=\"https://github.com/laosbustickets/southeast-asia-transport-data\">GitHub</a> (synced every night), <a href=\"https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data\">Hugging Face</a>, <a href=\"https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data\">Kaggle</a>, <a href=\"https://doi.org/10.5281/zenodo.23751855\">Zenodo (DOI 10.5281/zenodo.23751855)</a>.</p><p><strong>On one map:</strong> <a href=\"https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0\">all seven countries</a>. <strong>News:</strong> <a href=\"https://x.com/seatransporthub\">@seatransporthub on X</a>.</p>",
+   "tags": [
+    "Laos",
+    "border crossings",
+    "visa",
+    "immigration checkpoints",
+    "transport",
+    "open data"
+   ],
+   "accessInformation": "Laos Bus Tickets (laosbustickets.com). Lao Department of Immigration (checkpoint register); © OpenStreetMap contributors (positions).",
+   "licenseInfo": "<p><a href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 (CC BY 4.0)</a>. Credit Laos Bus Tickets (laosbustickets.com) with a link to its page.</p><p>For information only: services, border status and visa rules change. Check the website and official sources before travelling.</p>",
+   "extent": [
+    99.9,
+    13.8,
+    107.8,
+    22.6
+   ],
+   "checkpoints": "laos/checkpoints.csv"
   }
  ],
  "retired": {
