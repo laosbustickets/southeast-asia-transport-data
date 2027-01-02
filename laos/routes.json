@@ -14,7 +14,7 @@
       "to": "Bangkok",
       "country": "thailand",
       "checkpoint": "friendship-bridge-1",
-      "duration": "PT22H",
+      "duration": "PT17H",
       "durationText": "12–17 hrs",
       "fromLAK": 224118,
       "modes": [
@@ -155,7 +155,7 @@
       "to": "Chiang Rai",
       "country": "thailand",
       "checkpoint": "friendship-bridge-4",
-      "duration": "PT16H",
+      "duration": "PT18H",
       "durationText": "approx 18 hrs",
       "fromLAK": 1425657,
       "modes": [
@@ -345,7 +345,7 @@
       "to": "Hue",
       "country": "vietnam",
       "checkpoint": "namphao",
-      "duration": "PT22H",
+      "duration": "PT20H",
       "durationText": "approx 20 hrs",
       "fromLAK": 861041,
       "modes": [
@@ -497,7 +497,7 @@
       "to": "Da Nang",
       "country": "vietnam",
       "checkpoint": "naphao",
-      "duration": "PT16H",
+      "duration": "PT13H",
       "durationText": "approx 13 hrs",
       "fromLAK": 1043930,
       "modes": [
