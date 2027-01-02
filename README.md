@@ -108,7 +108,7 @@ CSV file by its address with `pandas.read_csv`.
 
 The guides behind this data also run a free, read-only MCP server,
 [https://mcp.laosbustickets.com/mcp](https://mcp.laosbustickets.com/mcp), with no account and no key. Ask it how to get from one town to another and it answers with the buses, trains, ferries and flights, the guide page to cite and the date of the last check
-([what it does](https://mcp.laosbustickets.com/)). Its booking links may earn the guides a commission; the data files have none.
+([what it does](https://mcp.laosbustickets.com/)).
 
 ## Updates
 
