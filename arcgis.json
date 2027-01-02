@@ -177,26 +177,26 @@
   {
    "country": "laos",
    "id": "7660ae3f891d462fab4d54d5968ce2bc",
-   "title": "Laos Border Checkpoints Map Data (GeoJSON)",
-   "snippet": "Official Laos border checkpoints with Thailand, Vietnam, Cambodia and China, airports and railway checkpoints: hours, visa on arrival, eVisa and coordinates. From laosbustickets.com. CC BY 4.0.",
-   "description": "<p>Every checkpoint on the Lao Department of Immigration register, as points: opening hours, visa-on-arrival and eVisa status, coordinates of the border post and the date each one was verified.</p><p><strong>Source:</strong> <a href=\"https://laosbustickets.com/laos-border-checkpoints/\">the Laos border checkpoints page</a> on Laos Bus Tickets, an independent travel guide in eight languages, which keeps the current version. This copy is refreshed when the data changes. Snapshot of {today}.</p><p><strong>The same data elsewhere:</strong> <a href=\"https://github.com/laosbustickets/southeast-asia-transport-data\">GitHub</a> (synced every night), <a href=\"https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data\">Hugging Face</a>, <a href=\"https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data\">Kaggle</a>, <a href=\"https://doi.org/10.5281/zenodo.23751855\">Zenodo (DOI 10.5281/zenodo.23751855)</a>.</p><p><strong>On one map:</strong> <a href=\"https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0\">all seven countries</a>. <strong>News:</strong> <a href=\"https://x.com/seatransporthub\">@seatransporthub on X</a>.</p>",
+   "title": "Laos Transport Map Data (GeoJSON)",
+   "snippet": "Towns, railway stations, airports and the 17 land border crossings of Laos with Thailand, Vietnam, China and Cambodia, and the Laos–China Railway. Data behind the Laos transport map on laosbustickets.com. ODbL 1.0.",
+   "description": "<p>Towns, railway stations, airports and border crossings as points, and the Laos–China Railway as a line. Each crossing has its opening hours, visa-on-arrival and eVisa status from the Lao Department of Immigration register, with a note where travellers report otherwise.</p><p><strong>Source:</strong> <a href=\"https://laosbustickets.com/laos-transport-map/\">the Laos transport map</a> on Laos Bus Tickets, an independent travel guide in eight languages, which keeps the current version. This copy is refreshed when the data changes. Snapshot of {today}.</p><p><strong>The same data elsewhere:</strong> <a href=\"https://github.com/laosbustickets/southeast-asia-transport-data\">GitHub</a> (synced every night), <a href=\"https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data\">Hugging Face</a>, <a href=\"https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data\">Kaggle</a>, <a href=\"https://doi.org/10.5281/zenodo.23751855\">Zenodo (DOI 10.5281/zenodo.23751855)</a>.</p><p><strong>On one map:</strong> <a href=\"https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0\">all seven countries</a>. <strong>News:</strong> <a href=\"https://x.com/seatransporthub\">@seatransporthub on X</a>.</p>",
    "tags": [
     "Laos",
+    "railway",
     "border crossings",
-    "visa",
-    "immigration checkpoints",
+    "airports",
     "transport",
     "open data"
    ],
    "accessInformation": "Laos Bus Tickets (laosbustickets.com). Lao Department of Immigration (checkpoint register); © OpenStreetMap contributors (positions).",
-   "licenseInfo": "<p><a href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 (CC BY 4.0)</a>. Credit Laos Bus Tickets (laosbustickets.com) with a link to its page.</p><p>For information only: services, border status and visa rules change. Check the website and official sources before travelling.</p>",
+   "licenseInfo": "<p><a href=\"https://opendatacommons.org/licenses/odbl/1-0/\">Open Database License 1.0 (ODbL)</a>. Credit Laos Bus Tickets (laosbustickets.com) with a link to its map page, and share adapted databases under the same licence. Positions © OpenStreetMap contributors.</p><p>For information only: services, border status and visa rules change. Check the website and official sources before travelling.</p>",
    "extent": [
     99.9,
     13.8,
     107.8,
     22.6
    ],
-   "checkpoints": "laos/checkpoints.csv"
+   "path": "laos/laos-transport-map.geojson"
   }
  ],
  "retired": {

@@ -17,7 +17,7 @@
       "site": "https://laosbustickets.com",
       "siteName": "Laos Bus Tickets",
       "dataPage": "https://laosbustickets.com/sources/#open-data",
-      "license": "CC BY 4.0",
+      "license": "CC BY 4.0; laos-transport-map.geojson ODbL 1.0",
       "zenodo": {
         "recordId": "23751856",
         "conceptDoi": "10.5281/zenodo.23751855"
@@ -46,6 +46,10 @@
           "path": "laos/routes.csv"
         },
         {
+          "key": "laos-transport-map.geojson",
+          "path": "laos/laos-transport-map.geojson"
+        },
+        {
           "key": "laos-train-timetable.json",
           "path": "laos/laos-train-timetable.json",
           "volatile": true
@@ -59,7 +63,7 @@
         ],
         "dir": "laos/maps"
       },
-      "description": "<p>Open data behind <a href=\"https://laosbustickets.com/\">laosbustickets.com</a>, an independent guide to travelling to, from and around Laos by bus, train and plane. These are the files the site's pages are generated from, archived as they were on the publication date of this version, without the site's booking links.</p><ul><li><strong>checkpoints.json</strong>: the official Laos international checkpoints on the Lao Department of Immigration register (land borders with Thailand, Vietnam, Cambodia and China, international airports and railway checkpoints), with opening hours, visa-on-arrival and eVisa status, field reports where they differ from the register, coordinates and a per-checkpoint verified date.</li><li><strong>routes.json</strong>: bus, train and flight routes to, from and within Laos, each with the border crossing used, duration, an indicative fare snapshot and whether it is bookable online. The pageUrl field links the guide page for each route.</li><li><strong>laos-train-timetable.json</strong>: Laos–China Railway passenger trains for the next seven days on the archive date (the live file is refreshed every morning).</li><li><strong>laos-transport-map-&lt;lang&gt;.svg</strong>: the Laos transport map in eight languages (en, fr, de, es, ja, ko, ru, zh), portrait and landscape.</li><li><strong>README.md</strong>: file descriptions, licence and suggested citation.</li></ul><p>Coordinates mark the border post itself, taken from OpenStreetMap and checked against satellite imagery; they are for map placement, not navigation.</p><p><strong>Licence:</strong> CC BY 4.0. Please credit \"Laos Bus Tickets (laosbustickets.com)\" and link to <a href=\"https://laosbustickets.com/laos-border-checkpoints/\">laosbustickets.com/laos-border-checkpoints</a> (checkpoints) or <a href=\"https://laosbustickets.com/routes/\">laosbustickets.com/routes</a> (routes). Positions from OpenStreetMap: © OpenStreetMap contributors.</p><p>Live versions: <a href=\"https://laosbustickets.com/data/\">laosbustickets.com/data</a>. Map: <a href=\"https://laosbustickets.com/laos-transport-map/\">laosbustickets.com/laos-transport-map</a>.</p>"
+      "description": "<p>Open data behind <a href=\"https://laosbustickets.com/\">laosbustickets.com</a>, an independent guide to travelling to, from and around Laos by bus, train and plane. These are the files the site's pages are generated from, archived as they were on the publication date of this version, without the site's booking links.</p><ul><li><strong>checkpoints.json</strong>: the official Laos international checkpoints on the Lao Department of Immigration register (land borders with Thailand, Vietnam, Cambodia and China, international airports and railway checkpoints), with opening hours, visa-on-arrival and eVisa status, field reports where they differ from the register, coordinates and a per-checkpoint verified date.</li><li><strong>routes.json</strong>: bus, train and flight routes to, from and within Laos, each with the border crossing used, duration, an indicative fare snapshot and whether it is bookable online. The pageUrl field links the guide page for each route.</li><li><strong>laos-train-timetable.json</strong>: Laos–China Railway passenger trains for the next seven days on the archive date (the live file is refreshed every morning).</li><li><strong>laos-transport-map.geojson</strong>: the map's towns, railway stations, airports, border crossings and railway line with OpenStreetMap positions (ODbL 1.0).</li><li><strong>laos-transport-map-&lt;lang&gt;.svg</strong>: the Laos transport map in eight languages (en, fr, de, es, ja, ko, ru, zh), portrait and landscape.</li><li><strong>README.md</strong>: file descriptions, licence and suggested citation.</li></ul><p>Coordinates mark the border post itself, taken from OpenStreetMap and checked against satellite imagery; they are for map placement, not navigation.</p><p><strong>Licence:</strong> CC BY 4.0 (laos-transport-map.geojson: ODbL 1.0). Please credit \"Laos Bus Tickets (laosbustickets.com)\" and link to <a href=\"https://laosbustickets.com/laos-border-checkpoints/\">laosbustickets.com/laos-border-checkpoints</a> (checkpoints) or <a href=\"https://laosbustickets.com/routes/\">laosbustickets.com/routes</a> (routes). Positions from OpenStreetMap: © OpenStreetMap contributors.</p><p>Live versions: <a href=\"https://laosbustickets.com/data/\">laosbustickets.com/data</a>. Map: <a href=\"https://laosbustickets.com/laos-transport-map/\">laosbustickets.com/laos-transport-map</a>.</p>"
     },
     {
       "id": "thailand",

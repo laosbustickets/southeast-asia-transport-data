@@ -75,7 +75,7 @@ Updates from the guides are posted on X: [@seatransporthub](https://x.com/seatra
 
 | Folder | Website | Files | Licence | Archived on Zenodo (all versions) |
 |---|---|---|---|---|
-| `laos/` | [Laos Bus Tickets](https://laosbustickets.com/sources/#open-data) | Border checkpoints register and bus, train and flight routes (JSON, CSV), Laos–China Railway timetable (next 7 days), transport map (SVG) | CC BY 4.0 | [10.5281/zenodo.23751855](https://doi.org/10.5281/zenodo.23751855) |
+| `laos/` | [Laos Bus Tickets](https://laosbustickets.com/sources/#open-data) | Border checkpoints register and bus, train and flight routes (JSON, CSV), Laos–China Railway timetable (next 7 days), transport map (SVG) and its towns, stations, crossings and railway (GeoJSON) | CC BY 4.0; ODbL 1.0 (GeoJSON) | [10.5281/zenodo.23751855](https://doi.org/10.5281/zenodo.23751855) |
 | `thailand/` | [Thailand Transport Hub](https://thailandtransporthub.com/about/#open-data) | Places with coordinates (CSV, JSON, GeoJSON), rail, road and ferry corridors, transport map (SVG, PNG) | ODbL 1.0 (data), CC BY 4.0 (map images) | [10.5281/zenodo.23751896](https://doi.org/10.5281/zenodo.23751896) |
 | `vietnam/` | [Vietnam Transport Guide](https://vietnamtransportguide.com/about/#open-data) | Land border crossings with China, Laos and Cambodia (CSV, JSON), map GeoJSON, transport map (SVG) | ODbL 1.0 | [10.5281/zenodo.23751898](https://doi.org/10.5281/zenodo.23751898) |
 | `cambodia/` | [Cambodia Transport Guide](https://cambodiatransportguide.com/about/#open-data) | Border crossings with Vietnam, Laos and Thailand (CSV, JSON), map GeoJSON, transport map (SVG) | ODbL 1.0 | [10.5281/zenodo.23751900](https://doi.org/10.5281/zenodo.23751900) |
@@ -88,6 +88,9 @@ zh). `datasets.json` lists every file with the address it is copied from.
 The Laos files are also published on their own as
 Laos Transport Data ([GitHub](https://github.com/laosbustickets/laos-transport-data),
 [Hugging Face](https://huggingface.co/datasets/laosbustickets/laos-transport-data)), with the train timetable fields explained.
+
+Japan has its own dataset, Japan Transport Data ([GitHub](https://github.com/JapanTransportHub/japan-transport-data),
+[Hugging Face](https://huggingface.co/datasets/JapanTransportHub/japan-transport-data)).
 
 ## Use it in Python
 
@@ -103,9 +106,8 @@ CSV file by its address with `pandas.read_csv`.
 ## Use it from an AI assistant
 
 The guides behind this data also run a free, read-only MCP server,
-[https://mcp.laosbustickets.com/mcp](https://mcp.laosbustickets.com/mcp), with no account and no key. Ask it how to get from one town to another and it names the guide page and the date of the last check
-([what it does](https://mcp.laosbustickets.com/)). Its booking links are affiliate links: the guides may earn a commission.
-The data files here contain none.
+[https://mcp.laosbustickets.com/mcp](https://mcp.laosbustickets.com/mcp), with no account and no key. Ask it how to get from one town to another and it answers with the buses, trains, ferries and flights, the guide page to cite and the date of the last check
+([what it does](https://mcp.laosbustickets.com/)). Its booking links may earn the guides a commission; the data files have none.
 
 ## Updates
 
@@ -120,7 +122,8 @@ All the sites' collection: [Southeast Asia Transport Open Data on Zenodo](https:
 ## Licences
 
 - **Laos**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "Laos Bus Tickets
-  (laosbustickets.com)". Checkpoint positions from OpenStreetMap.
+  (laosbustickets.com)". Checkpoint positions from OpenStreetMap. The map file `laos-transport-map.geojson` is under the
+  [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/).
 - **Thailand**: data files under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/),
   map images under CC BY 4.0. Credit "Thailand Transport Hub (thailandtransporthub.com)"; the
   sources' own terms are in `thailand/LICENSE.txt`.
