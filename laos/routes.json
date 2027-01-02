@@ -1,8 +1,6 @@
 {
   "_meta": {
     "verified": "2027-01-01",
-    "deeplinkPattern": "https://laosbustickets.com/go/{from}-{to}{suffix}",
-    "deeplinkNote": "bookingUrl and reverseBookingUrl are this site's own booking links for the route in each direction.",
     "note": "'bookable: false' means no bookable online inventory on any of several future dates checked, spread over weeks; the route stays listed as a real option with no booking link. A route that sells on any checked date stays bookable. fromLAK is an indicative 'from' fare snapshot in LAK, taken on the verified date, for sanity-checking only; never publish it as a fixed fare.",
     "flightsVerified": "Routes and indicative fares checked against live online booking inventory on 4 September 2026, last re-checked 1 January 2027.",
     "license": "https://creativecommons.org/licenses/by/4.0/",
@@ -39,8 +37,6 @@
         }
       ],
       "pageUrl": "https://laosbustickets.com/vientiane-bangkok/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-bangkok",
-      "reverseBookingUrl": "https://laosbustickets.com/go/bangkok-vientiane",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/friendship-bridge-1"
     },
     {
@@ -71,8 +67,6 @@
         }
       ],
       "pageUrl": "https://laosbustickets.com/laos-thailand-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-nongkhai",
-      "reverseBookingUrl": "https://laosbustickets.com/go/nongkhai-vientiane",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/friendship-bridge-1"
     },
     {
@@ -108,8 +102,6 @@
         }
       ],
       "pageUrl": "https://laosbustickets.com/laos-thailand-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-udonthani",
-      "reverseBookingUrl": "https://laosbustickets.com/go/udonthani-vientiane",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/friendship-bridge-1"
     },
     {
@@ -132,8 +124,6 @@
       "editorialNote": "Passes through Nong Khai on the way to northeastern Thailand's largest city, a common changeover point for onward Isaan destinations.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-thailand-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-khonkaen",
-      "reverseBookingUrl": "https://laosbustickets.com/go/khonkaen-vientiane",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/friendship-bridge-1"
     },
     {
@@ -157,8 +147,6 @@
       "editorialNote": "The long way round by road. Many travellers do only one leg this way and take the Mekong slow boat for the other, rather than the same road twice.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/chiang-mai-luang-prabang-bus/",
-      "bookingUrl": "https://laosbustickets.com/go/luangprabang-chiangmai",
-      "reverseBookingUrl": "https://laosbustickets.com/go/chiangmai-luangprabang",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/friendship-bridge-4"
     },
     {
@@ -180,8 +168,6 @@
       "editorialNote": "Several hours shorter than the Chiang Mai run, on the same road through Huay Xai.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/chiang-mai-luang-prabang-bus/",
-      "bookingUrl": "https://laosbustickets.com/go/luangprabang-chiangrai",
-      "reverseBookingUrl": "https://laosbustickets.com/go/chiangrai-luangprabang",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/friendship-bridge-4"
     },
     {
@@ -204,8 +190,6 @@
       "editorialNote": "The short final hop for travellers who took the two-day Mekong slow boat down from Luang Prabang.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/chiang-khong-huay-xai-border/",
-      "bookingUrl": "https://laosbustickets.com/go/huayxai-chiangrai",
-      "reverseBookingUrl": "https://laosbustickets.com/go/chiangrai-huayxai",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/friendship-bridge-4"
     },
     {
@@ -240,8 +224,6 @@
       "editorialNote": "The only Laos–Thailand crossing on this list that is a plain land border rather than a river bridge.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-thailand-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/pakse-ubonratchathani",
-      "reverseBookingUrl": "https://laosbustickets.com/go/ubonratchathani-pakse",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/vangtao-international-border-checkpoint"
     },
     {
@@ -281,8 +263,6 @@
       "editorialNote": "The crossing where the Thakhek Loop motorbike route begins on the Lao side.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-thailand-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/thakhek-nakhonphanom",
-      "reverseBookingUrl": "https://laosbustickets.com/go/nakhonphanom-thakhek",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/friendship-bridge-3"
     },
     {
@@ -335,8 +315,6 @@
       "editorialNote": "An overnight sleeper between the two capitals, the main road link on this border.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/vientiane-hanoi/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-hanoi",
-      "reverseBookingUrl": "https://laosbustickets.com/go/hanoi-vientiane",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/namphao-international-checkpoint"
     },
     {
@@ -380,8 +358,6 @@
       "editorialNote": "Crosses into central Vietnam, with Hue's imperial citadel a short hop onward from the border.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-vietnam-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-hue",
-      "reverseBookingUrl": "https://laosbustickets.com/go/hue-vientiane",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/namphao-international-checkpoint"
     },
     {
@@ -403,8 +379,6 @@
       "editorialNote": "The longest of the routes on this crossing, ending on Vietnam's central coast.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-vietnam-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-danang",
-      "reverseBookingUrl": "https://laosbustickets.com/go/danang-vientiane",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/namphao-international-checkpoint"
     },
     {
@@ -425,8 +399,6 @@
       "editorialNote": "The busiest Laos–Vietnam gate, on the way to Hue's imperial citadel.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-vietnam-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/savannakhet-hue",
-      "reverseBookingUrl": "https://laosbustickets.com/go/hue-savannakhet",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/dansavan-international-border-gate"
     },
     {
@@ -446,8 +418,6 @@
       "editorialNote": "The same crossing as the Hue service, continuing further down the coast.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-vietnam-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/savannakhet-danang",
-      "reverseBookingUrl": "https://laosbustickets.com/go/danang-savannakhet",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/dansavan-international-border-gate"
     },
     {
@@ -466,8 +436,6 @@
       "editorialNote": "The longest option on this crossing, for the capital rather than the central coast.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-vietnam-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/savannakhet-hanoi",
-      "reverseBookingUrl": "https://laosbustickets.com/go/hanoi-savannakhet",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/dansavan-international-border-gate"
     },
     {
@@ -494,8 +462,6 @@
         }
       ],
       "pageUrl": "https://laosbustickets.com/laos-vietnam-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/pakse-hue",
-      "reverseBookingUrl": "https://laosbustickets.com/go/hue-pakse",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/la-lai-international-checkpoint"
     },
     {
@@ -523,8 +489,6 @@
         }
       ],
       "pageUrl": "https://laosbustickets.com/laos-vietnam-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/pakse-danang",
-      "reverseBookingUrl": "https://laosbustickets.com/go/danang-pakse",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/la-lai-international-checkpoint"
     },
     {
@@ -543,8 +507,6 @@
       "editorialNote": "A quieter crossing than the others on this border, close to the Phong Nha caves.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-vietnam-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/thakhek-danang",
-      "reverseBookingUrl": "https://laosbustickets.com/go/danang-thakhek",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/naphao-international-border-checkpoint"
     },
     {
@@ -574,8 +536,6 @@
         }
       ],
       "pageUrl": "https://laosbustickets.com/luang-prabang-hanoi/",
-      "bookingUrl": "https://laosbustickets.com/go/luangprabang-hanoi",
-      "reverseBookingUrl": "https://laosbustickets.com/go/hanoi-luangprabang",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/namkan-international-checkpoint"
     },
     {
@@ -634,8 +594,6 @@
         }
       ],
       "pageUrl": "https://laosbustickets.com/laos-vietnam-border-crossings/",
-      "bookingUrl": "https://laosbustickets.com/go/thakhek-hue",
-      "reverseBookingUrl": "https://laosbustickets.com/go/hue-thakhek",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/dansavan-international-border-gate"
     },
     {
@@ -697,8 +655,6 @@
       "editorialNote": "The gateway to Angkor Wat, on Laos's only crossing into Cambodia.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-cambodia-border-crossing/",
-      "bookingUrl": "https://laosbustickets.com/go/pakse-siemreap",
-      "reverseBookingUrl": "https://laosbustickets.com/go/siemreap-pakse",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/nongnokkheane-international-border-checkpoint"
     },
     {
@@ -721,8 +677,6 @@
       "editorialNote": "The same crossing as the Siem Reap service, continuing south to the Cambodian capital.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-cambodia-border-crossing/",
-      "bookingUrl": "https://laosbustickets.com/go/pakse-phnompenh",
-      "reverseBookingUrl": "https://laosbustickets.com/go/phnompenh-pakse",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/nongnokkheane-international-border-checkpoint"
     },
     {
@@ -743,8 +697,6 @@
       "editorialNote": "The short version of this crossing, useful for breaking the longer Siem Reap or Phnom Penh journey.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-cambodia-border-crossing/",
-      "bookingUrl": "https://laosbustickets.com/go/pakse-stungtreng",
-      "reverseBookingUrl": "https://laosbustickets.com/go/stungtreng-pakse",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/nongnokkheane-international-border-checkpoint"
     },
     {
@@ -765,8 +717,6 @@
       "editorialNote": "Starts right at the border, shaving hours off the same journey from Pakse.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-cambodia-border-crossing/",
-      "bookingUrl": "https://laosbustickets.com/go/4000islands-siemreap",
-      "reverseBookingUrl": "https://laosbustickets.com/go/siemreap-4000islands",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/nongnokkheane-international-border-checkpoint"
     },
     {
@@ -788,8 +738,6 @@
       "editorialNote": "The shortest leg across this border, often paired with an onward bus the same day.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-cambodia-border-crossing/",
-      "bookingUrl": "https://laosbustickets.com/go/4000islands-stungtreng",
-      "reverseBookingUrl": "https://laosbustickets.com/go/stungtreng-4000islands",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/nongnokkheane-international-border-checkpoint"
     },
     {
@@ -810,8 +758,6 @@
       "editorialNote": "Starts closer to the crossing than the Pakse service, for travellers already based in the islands.",
       "verified": "2027-01-01",
       "pageUrl": "https://laosbustickets.com/laos-cambodia-border-crossing/",
-      "bookingUrl": "https://laosbustickets.com/go/4000islands-phnompenh",
-      "reverseBookingUrl": "https://laosbustickets.com/go/phnompenh-4000islands",
       "checkpointRegisterUrl": "https://immigration.gov.la/en/checkpoints/detail/nongnokkheane-international-border-checkpoint"
     },
     {
@@ -839,9 +785,7 @@
           "for": "bus station location and local transfers"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/vang-vieng-bus-train-tickets/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-vangvieng",
-      "reverseBookingUrl": "https://laosbustickets.com/go/vangvieng-vientiane"
+      "pageUrl": "https://laosbustickets.com/vang-vieng-bus-train-tickets/"
     },
     {
       "name": "Vientiane to Luang Prabang",
@@ -870,9 +814,7 @@
           "for": "northern and southern bus terminals"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/luang-prabang-bus-train-tickets/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-luangprabang",
-      "reverseBookingUrl": "https://laosbustickets.com/go/luangprabang-vientiane"
+      "pageUrl": "https://laosbustickets.com/luang-prabang-bus-train-tickets/"
     },
     {
       "name": "Vientiane to Pakse",
@@ -898,9 +840,7 @@
           "for": "Pakse bus station locations"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/pakse-bus-tickets/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-pakse",
-      "reverseBookingUrl": "https://laosbustickets.com/go/pakse-vientiane"
+      "pageUrl": "https://laosbustickets.com/pakse-bus-tickets/"
     },
     {
       "name": "Vientiane to Thakhek",
@@ -925,9 +865,7 @@
           "for": "duration and bus station location"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/thakhek-bus-tickets/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-thakhek",
-      "reverseBookingUrl": "https://laosbustickets.com/go/thakhek-vientiane"
+      "pageUrl": "https://laosbustickets.com/thakhek-bus-tickets/"
     },
     {
       "name": "Vientiane to Savannakhet",
@@ -951,9 +889,7 @@
           "for": "bus station location"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/savannakhet-bus-tickets/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-savannakhet",
-      "reverseBookingUrl": "https://laosbustickets.com/go/savannakhet-vientiane"
+      "pageUrl": "https://laosbustickets.com/savannakhet-bus-tickets/"
     },
     {
       "name": "Luang Prabang to Vang Vieng",
@@ -979,9 +915,7 @@
           "for": "bus station location and local transfers"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/vang-vieng-bus-train-tickets/",
-      "bookingUrl": "https://laosbustickets.com/go/luangprabang-vangvieng",
-      "reverseBookingUrl": "https://laosbustickets.com/go/vangvieng-luangprabang"
+      "pageUrl": "https://laosbustickets.com/vang-vieng-bus-train-tickets/"
     },
     {
       "name": "Luang Prabang to Nong Khiaw",
@@ -1006,9 +940,7 @@
           "for": "bus and minivan services"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/nong-khiaw-bus-tickets/",
-      "bookingUrl": "https://laosbustickets.com/go/luangprabang-nongkhiaw",
-      "reverseBookingUrl": "https://laosbustickets.com/go/nongkhiaw-luangprabang"
+      "pageUrl": "https://laosbustickets.com/nong-khiaw-bus-tickets/"
     },
     {
       "name": "Huay Xai to Luang Prabang",
@@ -1023,8 +955,7 @@
       "reverseBookable": false,
       "editorialNote": "The two-day Mekong slow boat, with a night in Pakbeng. The public boat also sells its tickets at the counter on the Huay Xai pier, and leaves late in the morning.",
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/chiang-mai-luang-prabang-bus/",
-      "bookingUrl": "https://laosbustickets.com/go/huayxai-luangprabang"
+      "pageUrl": "https://laosbustickets.com/chiang-mai-luang-prabang-bus/"
     },
     {
       "name": "Vientiane to Phonsavan",
@@ -1044,9 +975,7 @@
       "direct": true,
       "editorialNote": "Lao Airlines flies the same trip in 40 minutes, once or twice a day.",
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/phonsavan-bus-tickets/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-phonsavan",
-      "reverseBookingUrl": "https://laosbustickets.com/go/phonsavan-vientiane"
+      "pageUrl": "https://laosbustickets.com/phonsavan-bus-tickets/"
     },
     {
       "name": "Luang Prabang to Phonsavan",
@@ -1064,9 +993,7 @@
       "direct": true,
       "editorialNote": "Minivans leave early in the morning; there is no direct flight.",
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/phonsavan-bus-tickets/",
-      "bookingUrl": "https://laosbustickets.com/go/luangprabang-phonsavan",
-      "reverseBookingUrl": "https://laosbustickets.com/go/phonsavan-luangprabang"
+      "pageUrl": "https://laosbustickets.com/phonsavan-bus-tickets/"
     },
     {
       "name": "Paksan to Phonsavan",
@@ -1134,9 +1061,7 @@
           "for": "the seven-day advance booking window"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/train-tickets-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-luangprabang-train",
-      "reverseBookingUrl": "https://laosbustickets.com/go/luangprabang-vientiane-train"
+      "pageUrl": "https://laosbustickets.com/train-tickets-laos/"
     },
     {
       "name": "Vientiane to Vang Vieng",
@@ -1160,9 +1085,7 @@
           "for": "the seven-day advance booking window"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/train-tickets-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-vangvieng-train",
-      "reverseBookingUrl": "https://laosbustickets.com/go/vangvieng-vientiane-train"
+      "pageUrl": "https://laosbustickets.com/train-tickets-laos/"
     },
     {
       "name": "Vang Vieng to Luang Prabang",
@@ -1186,9 +1109,7 @@
           "for": "the seven-day advance booking window"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/train-tickets-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/vangvieng-luangprabang-train",
-      "reverseBookingUrl": "https://laosbustickets.com/go/luangprabang-vangvieng-train"
+      "pageUrl": "https://laosbustickets.com/train-tickets-laos/"
     },
     {
       "name": "Vientiane to Boten",
@@ -1211,9 +1132,7 @@
           "for": "the seven-day advance booking window"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/laos-china-border-crossing/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-boten-train",
-      "reverseBookingUrl": "https://laosbustickets.com/go/boten-vientiane-train"
+      "pageUrl": "https://laosbustickets.com/laos-china-border-crossing/"
     },
     {
       "name": "Vientiane to Kunming",
@@ -1236,9 +1155,7 @@
           "for": "the seven-day advance booking window"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/laos-china-border-crossing/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-kunming-train",
-      "reverseBookingUrl": "https://laosbustickets.com/go/kunming-vientiane-train"
+      "pageUrl": "https://laosbustickets.com/laos-china-border-crossing/"
     }
   ],
   "stations": [
@@ -1386,9 +1303,7 @@
       "bookable": true,
       "priority": 1,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/bangkok-vientiane-flight",
-      "reverseBookingUrl": "https://laosbustickets.com/go/vientiane-bangkok-flight"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
     },
     {
       "name": "Bangkok to Luang Prabang",
@@ -1399,9 +1314,7 @@
       "bookable": true,
       "priority": 1,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/bangkok-luangprabang-flight",
-      "reverseBookingUrl": "https://laosbustickets.com/go/luangprabang-bangkok-flight"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
     },
     {
       "name": "Chiang Mai to Luang Prabang",
@@ -1411,9 +1324,7 @@
       "fromNote": "from USD 133",
       "bookable": true,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/chiangmai-luangprabang-flight",
-      "reverseBookingUrl": "https://laosbustickets.com/go/luangprabang-chiangmai-flight"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
     },
     {
       "name": "Hanoi to Vientiane",
@@ -1424,9 +1335,7 @@
       "bookable": true,
       "priority": 1,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/hanoi-vientiane-flight",
-      "reverseBookingUrl": "https://laosbustickets.com/go/vientiane-hanoi-flight"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
     },
     {
       "name": "Hanoi to Luang Prabang",
@@ -1436,9 +1345,7 @@
       "fromNote": "from USD 119",
       "bookable": true,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/hanoi-luangprabang-flight",
-      "reverseBookingUrl": "https://laosbustickets.com/go/luangprabang-hanoi-flight"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
     },
     {
       "name": "Siem Reap to Luang Prabang",
@@ -1455,9 +1362,7 @@
           "for": "the VN930 schedule"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/siemreap-luangprabang-flight",
-      "reverseBookingUrl": "https://laosbustickets.com/go/luangprabang-siemreap-flight"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
     },
     {
       "name": "Vientiane to Pakse",
@@ -1468,9 +1373,7 @@
       "bookable": true,
       "direct": true,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-pakse-flight",
-      "reverseBookingUrl": "https://laosbustickets.com/go/pakse-vientiane-flight"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
     },
     {
       "name": "Ho Chi Minh City to Pakse",
@@ -1481,9 +1384,7 @@
       "bookable": true,
       "direct": true,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/hochiminhcity-pakse-flight",
-      "reverseBookingUrl": "https://laosbustickets.com/go/pakse-hochiminhcity-flight"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
     },
     {
       "name": "Vientiane to Phnom Penh",
@@ -1493,9 +1394,7 @@
       "fromNote": "from USD 217",
       "bookable": true,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/vientiane-phnompenh-flight",
-      "reverseBookingUrl": "https://laosbustickets.com/go/phnompenh-vientiane-flight"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
     },
     {
       "name": "Pakse to Siem Reap",
@@ -1505,9 +1404,7 @@
       "fromNote": "from USD 158",
       "bookable": true,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
-      "bookingUrl": "https://laosbustickets.com/go/pakse-siemreap-flight",
-      "reverseBookingUrl": "https://laosbustickets.com/go/siemreap-pakse-flight"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
     }
   ]
 }
