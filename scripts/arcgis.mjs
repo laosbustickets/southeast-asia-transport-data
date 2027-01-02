@@ -1,6 +1,6 @@
 // Keeps the ArcGIS Online items of account seatransport in step with the data: one GeoJSON item per country (seven,
 // Japan included) and the web map that shows them together. Texts, extents, tags and order: arcgis.json. Pictures:
-// arcgis/<country>.png.
+// arcgis/<country>.png, and arcgis/seven-countries.png for the web map.
 //
 // Daily GitHub Action (.github/workflows/arcgis.yml), after the nightly sync. An item is refreshed when its file
 // differs from the copy ArcGIS holds; its "Snapshot of <date>" then moves to today, and so does the web map's.
@@ -164,7 +164,7 @@ if (!changed.length) {
       say(`${item.country}: CREATED and public, id ${item.id} (write it in arcgis.json)`);
     }
   }
-  const update = { f: 'json', token, ...texts(WEBMAP) };
+  const update = { f: 'json', token, ...texts(WEBMAP), thumbnail: picture('seven-countries') };
   if (FORCE) {
     const map = await call(`${PORTAL}/content/items/${WEBMAP.id}/data?f=json&token=${token}`);
     map.operationalLayers = ITEMS.map(layer);
