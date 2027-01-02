@@ -1061,7 +1061,11 @@
           "for": "the seven-day advance booking window"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/train-tickets-laos/"
+      "pageUrl": "https://laosbustickets.com/train-tickets-laos/",
+      "modes": [
+        "train"
+      ],
+      "country": "domestic"
     },
     {
       "name": "Vientiane to Vang Vieng",
@@ -1085,7 +1089,11 @@
           "for": "the seven-day advance booking window"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/train-tickets-laos/"
+      "pageUrl": "https://laosbustickets.com/train-tickets-laos/",
+      "modes": [
+        "train"
+      ],
+      "country": "domestic"
     },
     {
       "name": "Vang Vieng to Luang Prabang",
@@ -1109,7 +1117,11 @@
           "for": "the seven-day advance booking window"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/train-tickets-laos/"
+      "pageUrl": "https://laosbustickets.com/train-tickets-laos/",
+      "modes": [
+        "train"
+      ],
+      "country": "domestic"
     },
     {
       "name": "Vientiane to Boten",
@@ -1132,7 +1144,11 @@
           "for": "the seven-day advance booking window"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/laos-china-border-crossing/"
+      "pageUrl": "https://laosbustickets.com/laos-china-border-crossing/",
+      "modes": [
+        "train"
+      ],
+      "country": "domestic"
     },
     {
       "name": "Vientiane to Kunming",
@@ -1155,7 +1171,11 @@
           "for": "the seven-day advance booking window"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/laos-china-border-crossing/"
+      "pageUrl": "https://laosbustickets.com/laos-china-border-crossing/",
+      "modes": [
+        "train"
+      ],
+      "country": "china"
     }
   ],
   "stations": [
@@ -1303,7 +1323,11 @@
       "bookable": true,
       "priority": 1,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
+      "modes": [
+        "flight"
+      ],
+      "country": "thailand"
     },
     {
       "name": "Bangkok to Luang Prabang",
@@ -1314,7 +1338,11 @@
       "bookable": true,
       "priority": 1,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
+      "modes": [
+        "flight"
+      ],
+      "country": "thailand"
     },
     {
       "name": "Chiang Mai to Luang Prabang",
@@ -1324,7 +1352,11 @@
       "fromNote": "from USD 133",
       "bookable": true,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
+      "modes": [
+        "flight"
+      ],
+      "country": "thailand"
     },
     {
       "name": "Hanoi to Vientiane",
@@ -1335,7 +1367,11 @@
       "bookable": true,
       "priority": 1,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
+      "modes": [
+        "flight"
+      ],
+      "country": "vietnam"
     },
     {
       "name": "Hanoi to Luang Prabang",
@@ -1345,7 +1381,11 @@
       "fromNote": "from USD 119",
       "bookable": true,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
+      "modes": [
+        "flight"
+      ],
+      "country": "vietnam"
     },
     {
       "name": "Siem Reap to Luang Prabang",
@@ -1362,7 +1402,11 @@
           "for": "the VN930 schedule"
         }
       ],
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
+      "modes": [
+        "flight"
+      ],
+      "country": "cambodia"
     },
     {
       "name": "Vientiane to Pakse",
@@ -1373,7 +1417,11 @@
       "bookable": true,
       "direct": true,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
+      "modes": [
+        "flight"
+      ],
+      "country": "domestic"
     },
     {
       "name": "Ho Chi Minh City to Pakse",
@@ -1384,7 +1432,11 @@
       "bookable": true,
       "direct": true,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
+      "modes": [
+        "flight"
+      ],
+      "country": "vietnam"
     },
     {
       "name": "Vientiane to Phnom Penh",
@@ -1394,7 +1446,11 @@
       "fromNote": "from USD 217",
       "bookable": true,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
+      "modes": [
+        "flight"
+      ],
+      "country": "cambodia"
     },
     {
       "name": "Pakse to Siem Reap",
@@ -1404,7 +1460,11 @@
       "fromNote": "from USD 158",
       "bookable": true,
       "verified": "2027-01-01",
-      "pageUrl": "https://laosbustickets.com/flights-to-laos/"
+      "pageUrl": "https://laosbustickets.com/flights-to-laos/",
+      "modes": [
+        "flight"
+      ],
+      "country": "cambodia"
     }
   ]
 }

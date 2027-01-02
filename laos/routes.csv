@@ -45,18 +45,18 @@ route,Vientiane to Phonsavan,Vientiane,Phonsavan,domestic,,bus|van|flight|taxi,a
 route,Luang Prabang to Phonsavan,Luang Prabang,Phonsavan,domestic,,van|bus,approx 8 hrs,325890,,yes,yes,2027-01-01,https://laosbustickets.com/phonsavan-bus-tickets/
 route,Paksan to Phonsavan,Paksan,Phonsavan,domestic,,bus,,,,no,,2027-01-01,https://laosbustickets.com/phonsavan-bus-tickets/
 route,Muang Khua to Dien Bien Phu,Muang Khua,Dien Bien Phu,vietnam,panghok,bus,,,,no,,2027-01-01,https://laosbustickets.com/laos-vietnam-border-crossings/
-train,Vientiane to Luang Prabang,Vientiane,Luang Prabang,,,,1 h 46 m – 2 h 54 m,977768,,yes,,2027-01-01,https://laosbustickets.com/train-tickets-laos/
-train,Vientiane to Vang Vieng,Vientiane,Vang Vieng,,,,about 1 hr,311950,,yes,,2027-01-01,https://laosbustickets.com/train-tickets-laos/
-train,Vang Vieng to Luang Prabang,Vang Vieng,Luang Prabang,,,,about 1 hr,321315,,yes,,2027-01-01,https://laosbustickets.com/train-tickets-laos/
-train,Vientiane to Boten,Vientiane,Boten,,,,3 h 6 m – 4 h 59 m,788371,,yes,,2027-01-01,https://laosbustickets.com/laos-china-border-crossing/
-train,Vientiane to Kunming,Vientiane,Kunming,,,,9.5–10 hrs including border formalities,2478052,,yes,,2027-01-01,https://laosbustickets.com/laos-china-border-crossing/
-flight,Bangkok to Vientiane,Bangkok,Vientiane,,,,about 1 h 15 m,,from USD 99,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
-flight,Bangkok to Luang Prabang,Bangkok,Luang Prabang,,,,about 1 h 30 m,,from USD 110,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
-flight,Chiang Mai to Luang Prabang,Chiang Mai,Luang Prabang,,,,about 50 min,,from USD 133,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
-flight,Hanoi to Vientiane,Hanoi,Vientiane,,,,about 1 h 15 m,,from USD 182,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
-flight,Hanoi to Luang Prabang,Hanoi,Luang Prabang,,,,about 1 h,,from USD 119,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
-flight,Siem Reap to Luang Prabang,Siem Reap,Luang Prabang,,,,about 1 h 35 m,,from USD 205,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
-flight,Vientiane to Pakse,Vientiane,Pakse,,,,about 1 h,,from USD 106,yes,yes,2027-01-01,https://laosbustickets.com/flights-to-laos/
-flight,Ho Chi Minh City to Pakse,Ho Chi Minh City,Pakse,,,,about 1 h 35 m,,from USD 120,yes,yes,2027-01-01,https://laosbustickets.com/flights-to-laos/
-flight,Vientiane to Phnom Penh,Vientiane,Phnom Penh,,,,about 1 h 35 m,,from USD 217,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
-flight,Pakse to Siem Reap,Pakse,Siem Reap,,,,about 1 h,,from USD 158,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
+train,Vientiane to Luang Prabang,Vientiane,Luang Prabang,domestic,,train,1 h 46 m – 2 h 54 m,977768,,yes,,2027-01-01,https://laosbustickets.com/train-tickets-laos/
+train,Vientiane to Vang Vieng,Vientiane,Vang Vieng,domestic,,train,about 1 hr,311950,,yes,,2027-01-01,https://laosbustickets.com/train-tickets-laos/
+train,Vang Vieng to Luang Prabang,Vang Vieng,Luang Prabang,domestic,,train,about 1 hr,321315,,yes,,2027-01-01,https://laosbustickets.com/train-tickets-laos/
+train,Vientiane to Boten,Vientiane,Boten,domestic,,train,3 h 6 m – 4 h 59 m,788371,,yes,,2027-01-01,https://laosbustickets.com/laos-china-border-crossing/
+train,Vientiane to Kunming,Vientiane,Kunming,china,,train,9.5–10 hrs including border formalities,2478052,,yes,,2027-01-01,https://laosbustickets.com/laos-china-border-crossing/
+flight,Bangkok to Vientiane,Bangkok,Vientiane,thailand,,flight,about 1 h 15 m,,from USD 99,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
+flight,Bangkok to Luang Prabang,Bangkok,Luang Prabang,thailand,,flight,about 1 h 30 m,,from USD 110,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
+flight,Chiang Mai to Luang Prabang,Chiang Mai,Luang Prabang,thailand,,flight,about 50 min,,from USD 133,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
+flight,Hanoi to Vientiane,Hanoi,Vientiane,vietnam,,flight,about 1 h 15 m,,from USD 182,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
+flight,Hanoi to Luang Prabang,Hanoi,Luang Prabang,vietnam,,flight,about 1 h,,from USD 119,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
+flight,Siem Reap to Luang Prabang,Siem Reap,Luang Prabang,cambodia,,flight,about 1 h 35 m,,from USD 205,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
+flight,Vientiane to Pakse,Vientiane,Pakse,domestic,,flight,about 1 h,,from USD 106,yes,yes,2027-01-01,https://laosbustickets.com/flights-to-laos/
+flight,Ho Chi Minh City to Pakse,Ho Chi Minh City,Pakse,vietnam,,flight,about 1 h 35 m,,from USD 120,yes,yes,2027-01-01,https://laosbustickets.com/flights-to-laos/
+flight,Vientiane to Phnom Penh,Vientiane,Phnom Penh,cambodia,,flight,about 1 h 35 m,,from USD 217,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/
+flight,Pakse to Siem Reap,Pakse,Siem Reap,cambodia,,flight,about 1 h,,from USD 158,yes,,2027-01-01,https://laosbustickets.com/flights-to-laos/

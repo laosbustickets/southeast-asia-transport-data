@@ -18,7 +18,9 @@
       "toId": "gilimanuk",
       "toLat": -8.162,
       "toLon": 114.43615,
-      "operators": [],
+      "operators": [
+        "ASDP Indonesia Ferry"
+      ],
       "page": "https://indonesiatransport.com/jakarta-to-bali/",
       "checked": "2027-01-02",
       "sources": [
@@ -38,7 +40,9 @@
       "toId": "lembar",
       "toLat": -8.73,
       "toLon": 116.07709,
-      "operators": [],
+      "operators": [
+        "ASDP Indonesia Ferry"
+      ],
       "page": "https://indonesiatransport.com/bali-to-lombok/",
       "checked": "2027-01-02",
       "sources": [
@@ -142,7 +146,9 @@
       "toId": "labuan-bajo",
       "toLat": -8.49364,
       "toLon": 119.87536,
-      "operators": [],
+      "operators": [
+        "ASDP Indonesia Ferry"
+      ],
       "page": "https://indonesiatransport.com/labuan-bajo/",
       "checked": "2027-01-02",
       "sources": [

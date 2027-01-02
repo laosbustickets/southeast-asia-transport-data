@@ -15,6 +15,9 @@ file-level date, since not every checkpoint is necessarily re-confirmed in the s
   bookable online.
 - `checkpoints.csv` and `routes.csv`: the same two lists as flat tables, one row per
   checkpoint and per route, for spreadsheets. The JSON files hold the full details.
+- `laos-transport-map.geojson`: the towns, railway stations, airports, border checkpoints and
+  railway lines of the Laos transport map, for any map software. Licence of this file: ODbL 1.0,
+  positions © OpenStreetMap contributors.
 - `laos-train-timetable.json`: every passenger train on the Laos–China Railway for the next
   seven days (stations, times, running days, through trains to Kunming), refreshed every
   morning at 06:00 Laos time from the official LCR Ticket app. Canonical page:
