@@ -17,6 +17,20 @@ export function loadManifest(file = new URL('../datasets.json', import.meta.url)
   return m;
 }
 
+// A file marked noBookingLinks in datasets.json is copied without its website's affiliate booking links: the copies are
+// open data and link to the guide pages only (owner, 2 January 2027). Everything else in the file stays as published.
+const BOOKING_KEYS = new Set(['bookingUrl', 'reverseBookingUrl', 'deeplinkPattern', 'deeplinkNote']);
+export function withoutBookingLinks(buf, key = 'file') {
+  const text = JSON.stringify(JSON.parse(buf.toString('utf8')), (k, v) => (BOOKING_KEYS.has(k) ? undefined : v), 2) + '\n';
+  if (/\/go\/|12go|sub_id=/i.test(text)) throw new Error(`${key}: a booking link is left after cleaning; add its field to BOOKING_KEYS`);
+  return Buffer.from(text);
+}
+// One file as every copy of the data gets it.
+export async function fetchFile(f) {
+  const buf = await download(f.url);
+  return f.noBookingLinks ? withoutBookingLinks(buf, f.key) : buf;
+}
+
 // Fetch with a few retries: a site that is briefly unreachable should not fail the run. One request every 200 ms so a
 // run never floods the sites (owner, 15 Nov 2026: "pace the uploads (for all platforms)").
 const sfetch = pacer(200, { label: 'download', retries: 3 });

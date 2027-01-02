@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadManifest, download } from './manifest.mjs';
+import { loadManifest, fetchFile } from './manifest.mjs';
 
 const root = resolve(process.argv[2] || join(dirname(fileURLToPath(import.meta.url)), '..'));
 const { datasets } = loadManifest();
@@ -12,7 +12,7 @@ for (const d of datasets) {
   for (const f of d.allFiles) {
     const out = join(root, f.path);
     mkdirSync(dirname(out), { recursive: true });
-    writeFileSync(out, await download(f.url));
+    writeFileSync(out, await fetchFile(f));
     count++;
   }
   console.log(`${d.id}: ${d.allFiles.length} files`);

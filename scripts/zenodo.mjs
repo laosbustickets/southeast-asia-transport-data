@@ -4,7 +4,7 @@
 // timetable, rewritten every morning) is archived with each new version but never triggers one.
 import { createHash } from 'node:crypto';
 import { appendFileSync } from 'node:fs';
-import { loadManifest, download } from './manifest.mjs';
+import { loadManifest, fetchFile } from './manifest.mjs';
 import { pacer } from './pace.mjs';
 
 const API = 'https://zenodo.org/api';
@@ -105,7 +105,7 @@ for (const d of datasets) {
     const latest = await api('GET', `/records/${d.zenodo.recordId}/versions/latest`);
     const remote = Object.fromEntries((await api('GET', `/records/${latest.id}/files`)).entries.map((e) => [e.key, e.checksum.replace(/^md5:/, '')]));
     const local = [];
-    for (const f of d.allFiles) { const buf = await download(f.url); local.push({ ...f, buf, md5: md5(buf) }); }
+    for (const f of d.allFiles) { const buf = await fetchFile(f); local.push({ ...f, buf, md5: md5(buf) }); }
     const changed = local.filter((f) => !f.volatile && remote[f.key] !== f.md5).map((f) => f.key);
     const gone = Object.keys(remote).filter((k) => !local.some((f) => f.key === k));
     if (!changed.length && !gone.length) { say(`${d.id}: unchanged since version ${latest.metadata.version} (record ${latest.id})`); continue; }
