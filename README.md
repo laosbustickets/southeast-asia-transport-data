@@ -90,7 +90,8 @@ Laos Transport Data ([GitHub](https://github.com/laosbustickets/laos-transport-d
 [Hugging Face](https://huggingface.co/datasets/laosbustickets/laos-transport-data)), with the train timetable fields explained.
 
 Japan has its own dataset, Japan Transport Data ([GitHub](https://github.com/JapanTransportHub/japan-transport-data),
-[Hugging Face](https://huggingface.co/datasets/JapanTransportHub/japan-transport-data)).
+[Hugging Face](https://huggingface.co/datasets/JapanTransportHub/japan-transport-data),
+[Kaggle](https://www.kaggle.com/datasets/seatransport/japan-transport-data)).
 
 ## Use it in Python
 
