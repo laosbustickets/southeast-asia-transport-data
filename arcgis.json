@@ -1,0 +1,205 @@
+{
+ "_about": "Texts, extents and order of the ArcGIS Online items of account seatransport, applied by scripts/arcgis.mjs (owner, 2 January 2027: 7 countries, 7 backlinks, best practice). Pictures: arcgis/<country>.png, made from the plain maps by SharedData/tools/commons/arcgis-pictures.mjs. No booking or MCP links here. An empty id is filled by finding the item by its title.",
+ "webmap": {
+  "id": "d12d40d4e7dd4611bb5929bef92666b0",
+  "title": "Transport Open Data Map: Southeast Asia and Japan (7 countries)",
+  "snippet": "Border crossings, towns, ports, stations and airports of Laos, Thailand, Vietnam, Cambodia, the Philippines, Indonesia and Japan on one map. Open data from seven independent travel guides.",
+  "description": "<p>One map of the open transport data of seven independent travel guides, one layer per country. Each layer has its own item page with its description, licence and credit.</p><ul><li>Laos: <a href=\"https://laosbustickets.com/\">Laos Bus Tickets</a></li><li>Thailand: <a href=\"https://thailandtransporthub.com/\">Thailand Transport Hub</a></li><li>Vietnam: <a href=\"https://vietnamtransportguide.com/\">Vietnam Transport Guide</a></li><li>Cambodia: <a href=\"https://cambodiatransportguide.com/\">Cambodia Transport Guide</a></li><li>The Philippines: <a href=\"https://philippinestransport.com/\">Philippines Transport</a></li><li>Indonesia: <a href=\"https://indonesiatransport.com/\">Indonesia Transport</a></li><li>Japan: <a href=\"https://japantransporthub.com/\">Japan Transport Hub</a></li></ul><p>The websites are the original sources. The layers are refreshed when the data changes. Snapshot of {today}.</p><p>Southeast Asian data elsewhere: <a href=\"https://github.com/laosbustickets/southeast-asia-transport-data\">GitHub</a>, <a href=\"https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data\">Hugging Face</a>, <a href=\"https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data\">Kaggle</a>, <a href=\"https://zenodo.org/communities/sea-transport-open-data/\">Zenodo (DOIs)</a>. News: <a href=\"https://x.com/seatransporthub\">@seatransporthub on X</a>.</p>",
+  "tags": [
+   "transport",
+   "border crossings",
+   "railway",
+   "ferries",
+   "airports",
+   "Southeast Asia",
+   "Japan",
+   "open data"
+  ],
+  "accessInformation": "Laos Bus Tickets (laosbustickets.com); Thailand Transport Hub (thailandtransporthub.com); Vietnam Transport Guide (vietnamtransportguide.com); Cambodia Transport Guide (cambodiatransportguide.com); Philippines Transport (philippinestransport.com); Indonesia Transport (indonesiatransport.com); Japan Transport Hub (japantransporthub.com). © OpenStreetMap contributors and the sources named on each layer.",
+  "extent": [
+   94.5,
+   -11.5,
+   146.5,
+   46.0
+  ]
+ },
+ "items": [
+  {
+   "country": "laos",
+   "id": "",
+   "title": "Laos Border Checkpoints Map Data (GeoJSON)",
+   "snippet": "Official Laos border checkpoints with Thailand, Vietnam, Cambodia and China, airports and railway checkpoints: hours, visa on arrival, eVisa and coordinates. From laosbustickets.com. CC BY 4.0.",
+   "description": "<p>Every checkpoint on the Lao Department of Immigration register, as points: opening hours, visa-on-arrival and eVisa status, coordinates of the border post and the date each one was verified.</p><p><strong>Source:</strong> <a href=\"https://laosbustickets.com/laos-border-checkpoints/\">the Laos border checkpoints page</a> on Laos Bus Tickets, an independent travel guide in eight languages, which keeps the current version. This copy is refreshed when the data changes. Snapshot of {today}.</p><p><strong>The same data elsewhere:</strong> <a href=\"https://github.com/laosbustickets/southeast-asia-transport-data\">GitHub</a> (synced every night), <a href=\"https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data\">Hugging Face</a>, <a href=\"https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data\">Kaggle</a>, <a href=\"https://doi.org/10.5281/zenodo.23751855\">Zenodo (DOI 10.5281/zenodo.23751855)</a>.</p><p><strong>On one map:</strong> <a href=\"https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0\">all seven countries</a>. <strong>News:</strong> <a href=\"https://x.com/seatransporthub\">@seatransporthub on X</a>.</p>",
+   "tags": [
+    "Laos",
+    "border crossings",
+    "visa",
+    "immigration checkpoints",
+    "transport",
+    "open data"
+   ],
+   "accessInformation": "Laos Bus Tickets (laosbustickets.com). Lao Department of Immigration (checkpoint register); © OpenStreetMap contributors (positions).",
+   "licenseInfo": "<p><a href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 (CC BY 4.0)</a>. Credit Laos Bus Tickets (laosbustickets.com) with a link to its page.</p><p>For information only: services, border status and visa rules change. Check the website and official sources before travelling.</p>",
+   "extent": [
+    99.9,
+    13.8,
+    107.8,
+    22.6
+   ],
+   "checkpoints": "laos/checkpoints.csv"
+  },
+  {
+   "country": "thailand",
+   "id": "3e71b74e55be4a868cfed71bb6f30819",
+   "path": "thailand/thailand-transport-map.geojson",
+   "title": "Thailand Transport Map Data (GeoJSON)",
+   "snippet": "Cities, islands, stations, piers, airports and border crossings of Thailand, with the main rail, road and ferry corridors. Data behind the Thailand transport map on thailandtransporthub.com. ODbL 1.0.",
+   "description": "<p>Places as points and rail lines, main road corridors and ferry routes as lines, with names in eight languages and a source for every place. Points are area references and lines are schematic.</p><p><strong>Source:</strong> <a href=\"https://thailandtransporthub.com/thailand-transport-map/\">the Thailand transport map</a> on Thailand Transport Hub, an independent travel guide in eight languages, which keeps the current version. This copy is refreshed when the data changes. Snapshot of {today}.</p><p><strong>The same data elsewhere:</strong> <a href=\"https://github.com/laosbustickets/southeast-asia-transport-data\">GitHub</a> (synced every night), <a href=\"https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data\">Hugging Face</a>, <a href=\"https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data\">Kaggle</a>, <a href=\"https://doi.org/10.5281/zenodo.23751896\">Zenodo (DOI 10.5281/zenodo.23751896)</a>.</p><p><strong>On one map:</strong> <a href=\"https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0\">all seven countries</a>. <strong>News:</strong> <a href=\"https://x.com/seatransporthub\">@seatransporthub on X</a>.</p>",
+   "tags": [
+    "Thailand",
+    "railway",
+    "ferries",
+    "airports",
+    "border crossings",
+    "transport",
+    "open data"
+   ],
+   "accessInformation": "Thailand Transport Hub (thailandtransporthub.com). Natural Earth; GeoNames (CC BY 4.0); OurAirports; © OpenStreetMap contributors (checkpoint positions).",
+   "licenseInfo": "<p><a href=\"https://opendatacommons.org/licenses/odbl/1-0/\">Open Database License 1.0 (ODbL)</a>. Credit Thailand Transport Hub (thailandtransporthub.com) with a link to its map page, and share adapted databases under the same licence. Positions © OpenStreetMap contributors.</p><p>For information only: services, border status and visa rules change. Check the website and official sources before travelling.</p>",
+   "extent": [
+    97.3,
+    5.6,
+    105.7,
+    20.5
+   ]
+  },
+  {
+   "country": "vietnam",
+   "id": "c78475928829443ba304c9a358eee068",
+   "path": "vietnam/vietnam-transport-map.geo.json",
+   "title": "Vietnam Transport Map Data (GeoJSON)",
+   "snippet": "Vietnam border crossings with China, Laos and Cambodia (status, e-visa, date checked), towns, airports, stations and piers, with bus, ferry and rail connections. From vietnamtransportguide.com. ODbL 1.0.",
+   "description": "<p>Border crossings, towns, airports, railway stations and piers as points; bus, ferry and rail connections as lines. Each crossing has its status, whether it accepts the Vietnamese e-visa, the date checked and its sources. Lines show which crossing a route uses, not the road.</p><p><strong>Source:</strong> <a href=\"https://vietnamtransportguide.com/vietnam-transport-map/\">the Vietnam transport map</a> on Vietnam Transport Guide, an independent travel guide in eight languages, which keeps the current version. This copy is refreshed when the data changes. Snapshot of {today}.</p><p><strong>The same data elsewhere:</strong> <a href=\"https://github.com/laosbustickets/southeast-asia-transport-data\">GitHub</a> (synced every night), <a href=\"https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data\">Hugging Face</a>, <a href=\"https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data\">Kaggle</a>, <a href=\"https://doi.org/10.5281/zenodo.23751898\">Zenodo (DOI 10.5281/zenodo.23751898)</a>.</p><p><strong>On one map:</strong> <a href=\"https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0\">all seven countries</a>. <strong>News:</strong> <a href=\"https://x.com/seatransporthub\">@seatransporthub on X</a>.</p>",
+   "tags": [
+    "Vietnam",
+    "border crossings",
+    "e-visa",
+    "railway",
+    "airports",
+    "transport",
+    "open data"
+   ],
+   "accessInformation": "Vietnam Transport Guide (vietnamtransportguide.com). © OpenStreetMap contributors (positions); Laos Bus Tickets (Laos gates).",
+   "licenseInfo": "<p><a href=\"https://opendatacommons.org/licenses/odbl/1-0/\">Open Database License 1.0 (ODbL)</a>. Credit Vietnam Transport Guide (vietnamtransportguide.com) with a link to its map page, and share adapted databases under the same licence. Positions © OpenStreetMap contributors.</p><p>For information only: services, border status and visa rules change. Check the website and official sources before travelling.</p>",
+   "extent": [
+    102.1,
+    8.5,
+    109.5,
+    23.4
+   ]
+  },
+  {
+   "country": "cambodia",
+   "id": "4a0796c473e24dd6be2473abaff00ffe",
+   "path": "cambodia/cambodia-transport-map.geo.json",
+   "title": "Cambodia Transport Map Data (GeoJSON)",
+   "snippet": "Cambodia border crossings with Vietnam, Laos and Thailand (status, e-visa, date checked), towns, airports, stations and ferry piers, with route connections. From cambodiatransportguide.com. ODbL 1.0.",
+   "description": "<p>Border crossings, towns, airports, railway stations and ferry piers as points; bus, ferry and rail connections as lines. Each crossing has its status, whether it accepts the Cambodian e-visa, the date checked and its sources.</p><p><strong>Source:</strong> <a href=\"https://cambodiatransportguide.com/cambodia-transport-map/\">the Cambodia transport map</a> on Cambodia Transport Guide, an independent travel guide in eight languages, which keeps the current version. This copy is refreshed when the data changes. Snapshot of {today}.</p><p><strong>The same data elsewhere:</strong> <a href=\"https://github.com/laosbustickets/southeast-asia-transport-data\">GitHub</a> (synced every night), <a href=\"https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data\">Hugging Face</a>, <a href=\"https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data\">Kaggle</a>, <a href=\"https://doi.org/10.5281/zenodo.23751900\">Zenodo (DOI 10.5281/zenodo.23751900)</a>.</p><p><strong>On one map:</strong> <a href=\"https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0\">all seven countries</a>. <strong>News:</strong> <a href=\"https://x.com/seatransporthub\">@seatransporthub on X</a>.</p>",
+   "tags": [
+    "Cambodia",
+    "border crossings",
+    "e-visa",
+    "ferries",
+    "railway",
+    "transport",
+    "open data"
+   ],
+   "accessInformation": "Cambodia Transport Guide (cambodiatransportguide.com). © OpenStreetMap contributors (positions).",
+   "licenseInfo": "<p><a href=\"https://opendatacommons.org/licenses/odbl/1-0/\">Open Database License 1.0 (ODbL)</a>. Credit Cambodia Transport Guide (cambodiatransportguide.com) with a link to its map page, and share adapted databases under the same licence. Positions © OpenStreetMap contributors.</p><p>For information only: services, border status and visa rules change. Check the website and official sources before travelling.</p>",
+   "extent": [
+    102.3,
+    10.0,
+    107.7,
+    14.7
+   ]
+  },
+  {
+   "country": "philippines",
+   "id": "626b574134c74f10baa714e38c2ed462",
+   "path": "philippines/philippines-transit-places.geojson",
+   "title": "Philippines Transport Map Data (GeoJSON)",
+   "snippet": "Towns, ferry ports and airports of the Philippines, with the ferry, bus and van connections between them. Data behind the Philippines transport map on philippinestransport.com. ODbL 1.0.",
+   "description": "<p>Towns, ferry ports and airports as points, with OpenStreetMap and Wikidata identifiers; ferry, bus and van connections as lines. Lines show which ports a route uses, not the sea lane.</p><p><strong>Source:</strong> <a href=\"https://philippinestransport.com/philippines-transport-map/\">the Philippines transport map</a> on Philippines Transport, an independent travel guide in eight languages, which keeps the current version. This copy is refreshed when the data changes. Snapshot of {today}.</p><p><strong>The same data elsewhere:</strong> <a href=\"https://github.com/laosbustickets/southeast-asia-transport-data\">GitHub</a> (synced every night), <a href=\"https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data\">Hugging Face</a>, <a href=\"https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data\">Kaggle</a>, <a href=\"https://doi.org/10.5281/zenodo.23830271\">Zenodo (DOI 10.5281/zenodo.23830271)</a>.</p><p><strong>On one map:</strong> <a href=\"https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0\">all seven countries</a>. <strong>News:</strong> <a href=\"https://x.com/seatransporthub\">@seatransporthub on X</a>.</p>",
+   "tags": [
+    "Philippines",
+    "ferries",
+    "ports",
+    "airports",
+    "islands",
+    "transport",
+    "open data"
+   ],
+   "accessInformation": "Philippines Transport (philippinestransport.com). © OpenStreetMap contributors (positions); Wikidata.",
+   "licenseInfo": "<p><a href=\"https://opendatacommons.org/licenses/odbl/1-0/\">Open Database License 1.0 (ODbL)</a>. Credit Philippines Transport (philippinestransport.com) with a link to its map page, and share adapted databases under the same licence. Positions © OpenStreetMap contributors.</p><p>For information only: services, border status and visa rules change. Check the website and official sources before travelling.</p>",
+   "extent": [
+    116.9,
+    5.0,
+    126.7,
+    18.7
+   ]
+  },
+  {
+   "country": "indonesia",
+   "id": "a569b035d7594a8792d3a1102e4f173f",
+   "path": "indonesia/indonesia-transit-places.geojson",
+   "title": "Indonesia Transport Map Data (GeoJSON)",
+   "snippet": "Towns, ports, stations and airports of Indonesia, with the train, ferry and fast-boat connections between them. Data behind the Indonesia transport map on indonesiatransport.com. ODbL 1.0.",
+   "description": "<p>Towns, ports, stations and airports as points, with OpenStreetMap and Wikidata identifiers; train, ferry and fast-boat connections as lines. Lines show which harbour or station a route uses, not the exact way.</p><p><strong>Source:</strong> <a href=\"https://indonesiatransport.com/indonesia-transport-map/\">the Indonesia transport map</a> on Indonesia Transport, an independent travel guide in eight languages, which keeps the current version. This copy is refreshed when the data changes. Snapshot of {today}.</p><p><strong>The same data elsewhere:</strong> <a href=\"https://github.com/laosbustickets/southeast-asia-transport-data\">GitHub</a> (synced every night), <a href=\"https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data\">Hugging Face</a>, <a href=\"https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data\">Kaggle</a>, <a href=\"https://doi.org/10.5281/zenodo.24192836\">Zenodo (DOI 10.5281/zenodo.24192836)</a>.</p><p><strong>On one map:</strong> <a href=\"https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0\">all seven countries</a>. <strong>News:</strong> <a href=\"https://x.com/seatransporthub\">@seatransporthub on X</a>.</p>",
+   "tags": [
+    "Indonesia",
+    "ferries",
+    "fast boats",
+    "railway",
+    "ports",
+    "transport",
+    "open data"
+   ],
+   "accessInformation": "Indonesia Transport (indonesiatransport.com). © OpenStreetMap contributors (positions); Wikidata.",
+   "licenseInfo": "<p><a href=\"https://opendatacommons.org/licenses/odbl/1-0/\">Open Database License 1.0 (ODbL)</a>. Credit Indonesia Transport (indonesiatransport.com) with a link to its map page, and share adapted databases under the same licence. Positions © OpenStreetMap contributors.</p><p>For information only: services, border status and visa rules change. Check the website and official sources before travelling.</p>",
+   "extent": [
+    95.0,
+    -11.0,
+    141.0,
+    6.0
+   ]
+  },
+  {
+   "country": "japan",
+   "id": "",
+   "path": "https://japantransporthub.com/data/japan-transport/places.geojson",
+   "title": "Japan Transport Map Data (GeoJSON)",
+   "snippet": "Main railway stations, ferry ports, islands and villages of Japan, with the Shinkansen, train, bus and ferry connections between them. From japantransporthub.com. CC BY 4.0.",
+   "description": "<p>Stations, ports, islands and villages as points, with names in English and Japanese; the Shinkansen, train, bus and ferry connections of the map as straight lines. It is not a track map or a timetable, and not every line or town is included.</p><p><strong>Source:</strong> <a href=\"https://japantransporthub.com/japan-transport-map/\">the Japan transport map</a> on Japan Transport Hub, an independent travel guide in eight languages, which keeps the current version. This copy is refreshed when the data changes. Snapshot of {today}.</p><p><strong>On one map:</strong> <a href=\"https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0\">all seven countries</a>. <strong>News:</strong> <a href=\"https://x.com/seatransporthub\">@seatransporthub on X</a>.</p>",
+   "tags": [
+    "Japan",
+    "railway",
+    "Shinkansen",
+    "ferries",
+    "stations",
+    "transport",
+    "open data"
+   ],
+   "accessInformation": "Japan Transport Hub (japantransporthub.com). National Land Numerical Information (Railway data), MLIT, processed; Wikidata; Natural Earth.",
+   "licenseInfo": "<p><a href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 (CC BY 4.0)</a>. Credit Japan Transport Hub (japantransporthub.com) with a link to its page.</p><p>For information only: services, border status and visa rules change. Check the website and official sources before travelling.</p>",
+   "extent": [
+    122.9,
+    24.0,
+    146.0,
+    45.6
+   ]
+  }
+ ],
+ "retired": {
+  "laos CSV": "e09a9fce08da41c5b03d71e37623eab3"
+ }
+}

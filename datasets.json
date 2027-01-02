@@ -25,7 +25,8 @@
       "files": [
         {
           "key": "README.md",
-          "path": "laos/README.md"
+          "path": "laos/README.md",
+          "copyReadme": true
         },
         {
           "key": "checkpoints.json",

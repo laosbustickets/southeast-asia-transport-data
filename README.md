@@ -27,6 +27,8 @@ tags:
 - ferries
 - maps
 - geojson
+size_categories:
+- n<1K
 configs:
 - config_name: laos_border_checkpoints
   data_files: laos/checkpoints.csv
@@ -66,7 +68,10 @@ The same data is also published as:
 - an **npm** package, [`@seatransport/data`](https://www.npmjs.com/package/@seatransport/data), and a **PyPI**
   package, [`sea-transport-data`](https://pypi.org/project/sea-transport-data/), both republished when the data changes;
 - an **ArcGIS Online** [web map](https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0) with
-  one layer per country, refreshed from here when a GeoJSON file changes.
+  one layer per country, refreshed when the data changes (Japan, from
+  [Japan Transport Hub](https://japantransporthub.com/), is on that map too).
+
+Updates from the guides are posted on X: [@seatransporthub](https://x.com/seatransporthub).
 
 | Folder | Website | Files | Licence | Archived on Zenodo (all versions) |
 |---|---|---|---|---|
@@ -79,6 +84,28 @@ The same data is also published as:
 
 Map images sit in each country's `maps/` folder, one per language (en, fr, de, es, ja, ko, ru,
 zh). `datasets.json` lists every file with the address it is copied from.
+
+The Laos files are also published on their own as
+Laos Transport Data ([GitHub](https://github.com/laosbustickets/laos-transport-data),
+[Hugging Face](https://huggingface.co/datasets/laosbustickets/laos-transport-data)), with the train timetable fields explained.
+
+## Use it in Python
+
+```python
+from datasets import load_dataset
+
+crossings = load_dataset("laosbustickets/southeast-asia-transport-data", "vietnam_border_crossings")
+```
+
+Each table listed at the top of the dataset card on Hugging Face has its own name. Without the `datasets` library, read any
+CSV file by its address with `pandas.read_csv`.
+
+## Use it from an AI assistant
+
+The guides behind this data also run a free, read-only MCP server,
+[https://mcp.laosbustickets.com/mcp](https://mcp.laosbustickets.com/mcp), with no account and no key. Ask it how to get from one town to another and it names the guide page and the date of the last check
+([what it does](https://mcp.laosbustickets.com/)). Its booking links are affiliate links: the guides may earn a commission.
+The data files here contain none.
 
 ## Updates
 
