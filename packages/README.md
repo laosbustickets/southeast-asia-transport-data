@@ -13,7 +13,7 @@ from GitHub, which is synced from the websites every night.
 
 | Country | Website (original source) | Files | Licence | Archive |
 |---|---|---|---|---|
-| `laos` | [laosbustickets.com](https://laosbustickets.com/) | border checkpoints, routes, train timetable | CC BY 4.0 | [10.5281/zenodo.23751855](https://doi.org/10.5281/zenodo.23751855) |
+| `laos` | [laosbustickets.com](https://laosbustickets.com/) | border checkpoints, routes, train timetable, transport map | CC BY 4.0; map GeoJSON ODbL 1.0 | [10.5281/zenodo.23751855](https://doi.org/10.5281/zenodo.23751855) |
 | `thailand` | [thailandtransporthub.com](https://thailandtransporthub.com/) | transport-map places and links | ODbL 1.0 | [10.5281/zenodo.23751896](https://doi.org/10.5281/zenodo.23751896) |
 | `vietnam` | [vietnamtransportguide.com](https://vietnamtransportguide.com/) | border crossings, transport map | ODbL 1.0 | [10.5281/zenodo.23751898](https://doi.org/10.5281/zenodo.23751898) |
 | `cambodia` | [cambodiatransportguide.com](https://cambodiatransportguide.com/) | border crossings, transport map | ODbL 1.0 | [10.5281/zenodo.23751900](https://doi.org/10.5281/zenodo.23751900) |
@@ -59,7 +59,7 @@ timetable = sea.load_latest("laos", "laos-train-timetable.json")            # cu
 
 ## Credit
 
-Laos is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the other countries' data files are
+Laos is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (its map GeoJSON under the ODbL); the other countries' data files are
 under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) (the Thailand folder's
 `LICENSE.txt` gives its sources' terms). Credit the country's website and its DOI, for example: "Data: Laos Bus
 Tickets (laosbustickets.com), doi:10.5281/zenodo.23751855". Fares and timetables are dated examples, not live
@@ -71,7 +71,7 @@ prices; check the website before you travel.
   [Kaggle](https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data) and
   [ArcGIS Online](https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0).
 - For AI assistants: a free, read-only MCP server with the guides' routes, https://mcp.laosbustickets.com/mcp (no key). Its
-  booking links are affiliate links; the data in this package contains none.
+  booking links may earn the guides a commission; the data in this package has none.
 - News: [@seatransporthub on X](https://x.com/seatransporthub).
 
 Source, issues and the full dataset (maps in eight languages included):
