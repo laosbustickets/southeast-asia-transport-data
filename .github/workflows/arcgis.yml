@@ -1,7 +1,7 @@
 name: Refresh the ArcGIS Online copies
 
-# Every day after the nightly sync: replace the ArcGIS Online copy of each country GeoJSON file (account
-# seatransport) when the file here changed (scripts/arcgis.mjs). Needs the secret ARCGIS_PASSWORD; without it the
+# Every day after the nightly sync: replace the ArcGIS Online copy of each country's GeoJSON (account seatransport,
+# seven countries) when the data changed (scripts/arcgis.mjs; texts in arcgis.json, pictures in arcgis/). Needs the secret ARCGIS_PASSWORD; without it the
 # run only reports. Manual runs default to a dry run.
 on:
   schedule:
@@ -13,7 +13,7 @@ on:
         type: boolean
         default: true
       force:
-        description: "Refresh every item even if unchanged"
+        description: "Send every item again with its texts and picture, create a missing item, rebuild the web map"
         type: boolean
         default: false
 
