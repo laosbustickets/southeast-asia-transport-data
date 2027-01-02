@@ -2106,6 +2106,206 @@
       ]
     },
     {
+      "id": "phitsanulok-airport",
+      "name": {
+        "en": "PHS",
+        "fr": "PHS",
+        "de": "PHS",
+        "es": "PHS",
+        "ja": "PHS",
+        "ko": "PHS",
+        "ru": "PHS",
+        "zh": "PHS"
+      },
+      "type": "airport",
+      "lat": 16.7829,
+      "lon": 100.279,
+      "coordinateRole": "area-reference",
+      "sourceIds": [
+        "map-airport-codes"
+      ]
+    },
+    {
+      "id": "lampang-airport",
+      "name": {
+        "en": "LPT",
+        "fr": "LPT",
+        "de": "LPT",
+        "es": "LPT",
+        "ja": "LPT",
+        "ko": "LPT",
+        "ru": "LPT",
+        "zh": "LPT"
+      },
+      "type": "airport",
+      "lat": 18.2709,
+      "lon": 99.5042,
+      "coordinateRole": "area-reference",
+      "sourceIds": [
+        "map-airport-codes"
+      ]
+    },
+    {
+      "id": "sukhothai-airport",
+      "name": {
+        "en": "THS",
+        "fr": "THS",
+        "de": "THS",
+        "es": "THS",
+        "ja": "THS",
+        "ko": "THS",
+        "ru": "THS",
+        "zh": "THS"
+      },
+      "type": "airport",
+      "lat": 17.238,
+      "lon": 99.8182,
+      "coordinateRole": "area-reference",
+      "sourceIds": [
+        "map-airport-codes"
+      ]
+    },
+    {
+      "id": "buri-ram-airport",
+      "name": {
+        "en": "BFV",
+        "fr": "BFV",
+        "de": "BFV",
+        "es": "BFV",
+        "ja": "BFV",
+        "ko": "BFV",
+        "ru": "BFV",
+        "zh": "BFV"
+      },
+      "type": "airport",
+      "lat": 15.2295,
+      "lon": 103.253,
+      "coordinateRole": "area-reference",
+      "sourceIds": [
+        "map-airport-codes"
+      ]
+    },
+    {
+      "id": "ubon-ratchathani-airport",
+      "name": {
+        "en": "UBP",
+        "fr": "UBP",
+        "de": "UBP",
+        "es": "UBP",
+        "ja": "UBP",
+        "ko": "UBP",
+        "ru": "UBP",
+        "zh": "UBP"
+      },
+      "type": "airport",
+      "lat": 15.2513,
+      "lon": 104.87,
+      "coordinateRole": "area-reference",
+      "sourceIds": [
+        "map-airport-codes"
+      ]
+    },
+    {
+      "id": "khon-kaen-airport",
+      "name": {
+        "en": "KKC",
+        "fr": "KKC",
+        "de": "KKC",
+        "es": "KKC",
+        "ja": "KKC",
+        "ko": "KKC",
+        "ru": "KKC",
+        "zh": "KKC"
+      },
+      "type": "airport",
+      "lat": 16.4666,
+      "lon": 102.784,
+      "coordinateRole": "area-reference",
+      "sourceIds": [
+        "map-airport-codes"
+      ]
+    },
+    {
+      "id": "udon-thani-airport",
+      "name": {
+        "en": "UTH",
+        "fr": "UTH",
+        "de": "UTH",
+        "es": "UTH",
+        "ja": "UTH",
+        "ko": "UTH",
+        "ru": "UTH",
+        "zh": "UTH"
+      },
+      "type": "airport",
+      "lat": 17.3862,
+      "lon": 102.7886,
+      "coordinateRole": "area-reference",
+      "sourceIds": [
+        "map-airport-codes"
+      ]
+    },
+    {
+      "id": "nakhon-phanom-airport",
+      "name": {
+        "en": "KOP",
+        "fr": "KOP",
+        "de": "KOP",
+        "es": "KOP",
+        "ja": "KOP",
+        "ko": "KOP",
+        "ru": "KOP",
+        "zh": "KOP"
+      },
+      "type": "airport",
+      "lat": 17.3838,
+      "lon": 104.643,
+      "coordinateRole": "area-reference",
+      "sourceIds": [
+        "map-airport-codes"
+      ]
+    },
+    {
+      "id": "nakhon-si-thammarat-airport",
+      "name": {
+        "en": "NST",
+        "fr": "NST",
+        "de": "NST",
+        "es": "NST",
+        "ja": "NST",
+        "ko": "NST",
+        "ru": "NST",
+        "zh": "NST"
+      },
+      "type": "airport",
+      "lat": 8.5396,
+      "lon": 99.9447,
+      "coordinateRole": "area-reference",
+      "sourceIds": [
+        "map-airport-codes"
+      ]
+    },
+    {
+      "id": "trat-airport",
+      "name": {
+        "en": "TDX",
+        "fr": "TDX",
+        "de": "TDX",
+        "es": "TDX",
+        "ja": "TDX",
+        "ko": "TDX",
+        "ru": "TDX",
+        "zh": "TDX"
+      },
+      "type": "airport",
+      "lat": 12.2746,
+      "lon": 102.319,
+      "coordinateRole": "area-reference",
+      "sourceIds": [
+        "map-airport-codes"
+      ]
+    },
+    {
       "id": "mae-sai",
       "name": {
         "en": "Mae Sai ↔ Tachileik",

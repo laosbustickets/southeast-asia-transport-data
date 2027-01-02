@@ -2,7 +2,7 @@
   "name": "Indonesia transit places",
   "publisher": "IndonesiaTransport.com",
   "homepage": "https://indonesiatransport.com/indonesia-transport-map/",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "license": "ODbL-1.0",
   "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
   "attribution": "Positions © OpenStreetMap contributors (ODbL). Connections: IndonesiaTransport.com.",
@@ -320,6 +320,36 @@
       "lat": -6.97162,
       "lon": 110.37209,
       "position": "relation/20438368",
+      "wikidata": null
+    },
+    {
+      "id": "adisutjipto",
+      "name": "JOG",
+      "kind": "airport",
+      "iata": "JOG",
+      "lat": -7.79317,
+      "lon": 110.43245,
+      "position": "way/154237406",
+      "wikidata": null
+    },
+    {
+      "id": "adi-soemarmo",
+      "name": "SOC",
+      "kind": "airport",
+      "iata": "SOC",
+      "lat": -7.51634,
+      "lon": 110.76082,
+      "position": "way/567855358",
+      "wikidata": null
+    },
+    {
+      "id": "husein-sastranegara",
+      "name": "BDO",
+      "kind": "airport",
+      "iata": "BDO",
+      "lat": -6.8995,
+      "lon": 107.57609,
+      "position": "way/95608889",
       "wikidata": null
     }
   ]

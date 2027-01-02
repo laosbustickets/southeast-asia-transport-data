@@ -2006,6 +2006,196 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          100.279,
+          16.7829
+        ]
+      },
+      "properties": {
+        "id": "phitsanulok-airport",
+        "name": "PHS",
+        "kind": "airport",
+        "coordinateRole": "area-reference",
+        "sourceIds": [
+          "map-airport-codes"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.5042,
+          18.2709
+        ]
+      },
+      "properties": {
+        "id": "lampang-airport",
+        "name": "LPT",
+        "kind": "airport",
+        "coordinateRole": "area-reference",
+        "sourceIds": [
+          "map-airport-codes"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.8182,
+          17.238
+        ]
+      },
+      "properties": {
+        "id": "sukhothai-airport",
+        "name": "THS",
+        "kind": "airport",
+        "coordinateRole": "area-reference",
+        "sourceIds": [
+          "map-airport-codes"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.253,
+          15.2295
+        ]
+      },
+      "properties": {
+        "id": "buri-ram-airport",
+        "name": "BFV",
+        "kind": "airport",
+        "coordinateRole": "area-reference",
+        "sourceIds": [
+          "map-airport-codes"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.87,
+          15.2513
+        ]
+      },
+      "properties": {
+        "id": "ubon-ratchathani-airport",
+        "name": "UBP",
+        "kind": "airport",
+        "coordinateRole": "area-reference",
+        "sourceIds": [
+          "map-airport-codes"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.784,
+          16.4666
+        ]
+      },
+      "properties": {
+        "id": "khon-kaen-airport",
+        "name": "KKC",
+        "kind": "airport",
+        "coordinateRole": "area-reference",
+        "sourceIds": [
+          "map-airport-codes"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.7886,
+          17.3862
+        ]
+      },
+      "properties": {
+        "id": "udon-thani-airport",
+        "name": "UTH",
+        "kind": "airport",
+        "coordinateRole": "area-reference",
+        "sourceIds": [
+          "map-airport-codes"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.643,
+          17.3838
+        ]
+      },
+      "properties": {
+        "id": "nakhon-phanom-airport",
+        "name": "KOP",
+        "kind": "airport",
+        "coordinateRole": "area-reference",
+        "sourceIds": [
+          "map-airport-codes"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.9447,
+          8.5396
+        ]
+      },
+      "properties": {
+        "id": "nakhon-si-thammarat-airport",
+        "name": "NST",
+        "kind": "airport",
+        "coordinateRole": "area-reference",
+        "sourceIds": [
+          "map-airport-codes"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.319,
+          12.2746
+        ]
+      },
+      "properties": {
+        "id": "trat-airport",
+        "name": "TDX",
+        "kind": "airport",
+        "coordinateRole": "area-reference",
+        "sourceIds": [
+          "map-airport-codes"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           99.87617,
           20.43353
         ]

@@ -2,7 +2,7 @@
   "name": "Philippines transit places",
   "publisher": "PhilippinesTransport.com",
   "homepage": "https://philippinestransport.com/philippines-transport-map/",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "license": "ODbL-1.0",
   "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
   "attribution": "Positions © OpenStreetMap contributors (ODbL). Connections: PhilippinesTransport.com.",
@@ -448,6 +448,26 @@
       "lat": 7.12499,
       "lon": 125.64478,
       "position": "way/313088016",
+      "wikidata": null
+    },
+    {
+      "id": "surigao",
+      "name": "SUG",
+      "kind": "airport",
+      "iata": "SUG",
+      "lat": 9.75769,
+      "lon": 125.48156,
+      "position": "relation/12885329",
+      "wikidata": null
+    },
+    {
+      "id": "san-vicente",
+      "name": "SWL",
+      "kind": "airport",
+      "iata": "SWL",
+      "lat": 10.52456,
+      "lon": 119.27299,
+      "position": "way/414040342",
       "wikidata": null
     }
   ]

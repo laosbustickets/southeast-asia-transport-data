@@ -19,15 +19,9 @@ file-level date, since not every checkpoint is necessarily re-confirmed in the s
   seven days (stations, times, running days, through trains to Kunming), refreshed every
   morning at 06:00 Laos time from the official LCR Ticket app. Canonical page:
   https://laosbustickets.com/train-tickets-laos/#timetable
-- `laos-china-railway-gtfs.zip`: Laos–China Railway timetable as a standard GTFS Schedule
-  feed (transit timetables for journey-planning apps, Google Maps, OpenTripPlanner, Transitous
-  and researchers), refreshed every morning from the official LCR Ticket app.
 - `laos-transport-map-<lang>.svg` (and `-landscape.svg`): the Laos transport map in eight
   languages, redrawn from the two JSON files above. Canonical page:
   https://laosbustickets.com/laos-transport-map/
-- `checkpoint-badge.svg`: a small embeddable badge showing the checkpoint count and the
-  register's last-verified date, for linking back to /laos-border-checkpoints/ from a
-  blog post or another site. Regenerated on every build from the same `_meta` block.
 
 Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Please credit
 "Laos Bus Tickets (laosbustickets.com)" and link to the canonical page:
@@ -35,8 +29,10 @@ https://laosbustickets.com/laos-border-checkpoints/ for checkpoints.json, or
 https://laosbustickets.com/routes/ for routes.json. Suggested citation:
 Laos Bus Tickets, "Laos Border Checkpoints Register", verified 2027-01-01,
 https://laosbustickets.com/laos-border-checkpoints/.
-In routes.json, bookingUrl and reverseBookingUrl are this site's own booking redirects
-(affiliate links; see https://laosbustickets.com/affiliate-disclosure/), and every
+In routes.json on laosbustickets.com, bookingUrl and reverseBookingUrl are this site's own
+booking links (affiliate links: we may earn a commission if you book through them, at no extra
+cost to you; see https://laosbustickets.com/affiliate-disclosure/). The copies on GitHub,
+Hugging Face, Kaggle and Zenodo leave those two fields out. Every
 cross-border route carries checkpointRegisterUrl, the official Lao register page for the
 crossing it uses. checkpoints.json and routes.json change when the facts they describe
 change; the timetable changes every morning.

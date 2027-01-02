@@ -104,6 +104,16 @@ samui-airport,USM,airport,9.54779,100.062,area-reference,https://github.com/data
 phuket-airport,HKT,airport,8.11326,98.3174,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
 hat-yai-airport,HDY,airport,6.93321,100.393,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
 trang-airport,TST,airport,7.50874,99.6166,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
+phitsanulok-airport,PHS,airport,16.7829,100.279,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
+lampang-airport,LPT,airport,18.2709,99.5042,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
+sukhothai-airport,THS,airport,17.238,99.8182,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
+buri-ram-airport,BFV,airport,15.2295,103.253,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
+ubon-ratchathani-airport,UBP,airport,15.2513,104.87,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
+khon-kaen-airport,KKC,airport,16.4666,102.784,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
+udon-thani-airport,UTH,airport,17.3862,102.7886,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
+nakhon-phanom-airport,KOP,airport,17.3838,104.643,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
+nakhon-si-thammarat-airport,NST,airport,8.5396,99.9447,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
+trat-airport,TDX,airport,12.2746,102.319,area-reference,https://github.com/datasets/airport-codes/blob/master/data/airport-codes.csv
 mae-sai,Mae Sai ↔ Tachileik,border,20.43353,99.87617,area-reference,https://download.geonames.org/export/dump/TH.zip
 sadao,Sadao ↔ Bukit Kayu Hitam,border,6.63883,100.42342,area-reference,https://download.geonames.org/export/dump/TH.zip
 ranong,Ranong ↔ Kawthaung,border,9.96583,98.63476,area-reference,https://download.geonames.org/export/dump/TH.zip
