@@ -70,8 +70,7 @@ prices; check the website before you travel.
 - The same data on [Hugging Face](https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data),
   [Kaggle](https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data) and
   [ArcGIS Online](https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0).
-- For AI assistants: a free, read-only MCP server with the guides' routes, https://mcp.laosbustickets.com/mcp (no key). Its
-  booking links may earn the guides a commission; the data in this package has none.
+- For AI assistants: a free, read-only MCP server with the guides' routes, https://mcp.laosbustickets.com/mcp (no key).
 - News: [@seatransporthub on X](https://x.com/seatransporthub).
 
 Source, issues and the full dataset (maps in eight languages included):
