@@ -65,5 +65,14 @@ under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/
 Tickets (laosbustickets.com), doi:10.5281/zenodo.23751855". Fares and timetables are dated examples, not live
 prices; check the website before you travel.
 
+## Related
+
+- The same data on [Hugging Face](https://huggingface.co/datasets/laosbustickets/southeast-asia-transport-data),
+  [Kaggle](https://www.kaggle.com/datasets/seatransport/southeast-asia-transport-data) and
+  [ArcGIS Online](https://www.arcgis.com/home/item.html?id=d12d40d4e7dd4611bb5929bef92666b0).
+- For AI assistants: a free, read-only MCP server with the guides' routes, https://mcp.laosbustickets.com/mcp (no key). Its
+  booking links are affiliate links; the data in this package contains none.
+- News: [@seatransporthub on X](https://x.com/seatransporthub).
+
 Source, issues and the full dataset (maps in eight languages included):
 [github.com/laosbustickets/southeast-asia-transport-data](https://github.com/laosbustickets/southeast-asia-transport-data).
